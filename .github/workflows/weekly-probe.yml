@@ -25,7 +25,10 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add status.json dist/sources.json
+          # status.json + probe-history.json are probe artifacts; dist/sources.json
+          # is the rebuilt index. Histories must persist across runs so okStreak
+          # (consecutive failures) accumulates week over week.
+          git add status.json probe-history.json dist/sources.json
           if ! git diff --cached --quiet; then
             git commit -m "chore: weekly source probe $(date -u +%Y-%m-%d)"
             # Rebase onto any concurrent commits (e.g. docs pushed mid-run)
