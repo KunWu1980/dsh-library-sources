@@ -5,21 +5,21 @@
   "region": "广东",
   "category": "古籍/地方文献/华侨报刊",
   "priority": 1,
-  "status": "candidate",
+  "status": "active",
   "access": "anonymous",
   "homepage": "https://www.zslib.com.cn/",
   "description": "广东省立中山图书馆开放资源目录，通过公开 API 可按分类列出资源并筛出匿名可读项（needLogin=N）。缩微数字化文献 160 万拍、珍稀古籍 34 部、1949 年前华侨报刊 200 余种。",
-  "capabilities": ["browse", "metadata", "link"],
-  "adapter": "none",
-  "adapterNote": "公开 API：POST https://www.zslib.com.cn/Api/GetRlmsList，body {\"cate\":\"gj\",\"page\":1,\"pageSize\":20}（cate=gj/dfwx/tszy/wwzy/ysp/sw），返回 list[].libs[0].{onlyid,needLogin,url}；needLogin=N 即匿名可读；跳转 /jump?onlyid=...&appid=...。逐页图片接口需抓包。",
+  "capabilities": ["browse", "metadata", "read"],
+  "adapter": "builtin:gd",
+  "adapterNote": "已接入（文本适配器）：广东通志开放 OCR 全文。GET 183.63.187.55/prod-api/client/tree/list?type=1（25 个带 mediaId 的叶子）；getMediaTrees 取书名/作者；listFiles + getFileContentPunc 取繁简 OCR 全文。纯文本逐页阅读，无需破解图片 AES。",
   "license": "公版古籍/民国报刊",
-  "rightsNote": "仅收录 API 标记 needLogin=N 的公开资源",
+  "rightsNote": "仅在线阅读公开 OCR 文本，不下载图片、不落盘",
   "probe": {
     "method": "POST",
     "url": "https://www.zslib.com.cn/Api/GetRlmsList",
     "body": {"cate": "gj", "page": 1, "pageSize": 20},
     "expectStatus": 200
   },
-  "effort": "0.5-1 人日（元数据层易，逐页需抓包）",
+  "effort": "已接入（文本适配器，2026-11-28）",
   "addedAt": "2026-11-27"
 }
