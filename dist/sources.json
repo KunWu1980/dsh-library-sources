@@ -2,9 +2,9 @@
   "schema": 1,
   "name": "dsh-library-sources",
   "description": "国内图书馆开放/免版权书籍源索引，供 DSH 书架插件在线图书馆同步使用",
-  "updatedAt": "2026-11-27T17:49:32.601Z",
-  "fetchedAt": "2026-11-27T15:54:23.311Z",
-  "count": 6,
+  "updatedAt": "2026-11-27T18:04:45.145Z",
+  "fetchedAt": "2026-11-27T18:04:37.596Z",
+  "count": 13,
   "activeCount": 3,
   "sources": [
     {
@@ -31,8 +31,8 @@
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 290,
-        "checkedAt": "2026-11-27T15:54:23.311Z"
+        "latencyMs": 1251,
+        "checkedAt": "2026-11-27T18:04:37.596Z"
       }
     },
     {
@@ -59,8 +59,8 @@
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 703,
-        "checkedAt": "2026-11-27T15:54:23.311Z"
+        "latencyMs": 332,
+        "checkedAt": "2026-11-27T18:04:37.596Z"
       }
     },
     {
@@ -88,8 +88,8 @@
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 89,
-        "checkedAt": "2026-11-27T15:54:23.311Z"
+        "latencyMs": 78,
+        "checkedAt": "2026-11-27T18:04:37.596Z"
       }
     },
     {
@@ -116,8 +116,8 @@
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 395,
-        "checkedAt": "2026-11-27T15:54:23.311Z"
+        "latencyMs": 515,
+        "checkedAt": "2026-11-27T18:04:37.596Z"
       }
     },
     {
@@ -137,7 +137,7 @@
         "ocr-text"
       ],
       "adapter": "none",
-      "adapterNote": "平台单一 JS /assets/js/v2.js?v=2026011508（len 12788），endpoint 待逆向。",
+      "adapterNote": "发现为超星(wisweb) SSR 平台：主站页面 /mhssr2/ 返回 1.3MB SSR 文档，/v2/p/<id>.json 返回「参数解密错误」50x，页面数据由 __NUXT__ 内嵌（含《洪武南藏》条目），真实 API 需 Chaoxing 客户端 SDK 加密参数，无法匿名直连——需本地截获浏览器会话或放弃直连方向。",
       "license": "公版古籍",
       "rightsNote": "免费开放。",
       "effort": "2-3 人日",
@@ -145,8 +145,63 @@
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 167,
-        "checkedAt": "2026-11-27T15:54:23.311Z"
+        "latencyMs": 1202,
+        "checkedAt": "2026-11-27T18:04:37.596Z"
+      }
+    },
+    {
+      "id": "chongqing",
+      "name": "重庆·北碚古籍全文检索平台",
+      "nameEn": "Chongqing Beibei Ancient Books Full-text Search",
+      "region": "重庆",
+      "category": "古籍",
+      "priority": 2,
+      "status": "candidate",
+      "access": "anonymous",
+      "homepage": "https://www.cqlib.cn/",
+      "capabilities": [
+        "search",
+        "browse",
+        "page-image",
+        "ocr-text"
+      ],
+      "adapter": "none",
+      "adapterNote": "试用平台，端点待逆向。",
+      "license": "公版古籍",
+      "rightsNote": "免费试用开放。",
+      "effort": "1-2 人日",
+      "addedAt": "2026-11-28",
+      "health": {
+        "ok": true,
+        "httpStatus": 200,
+        "latencyMs": 257,
+        "checkedAt": "2026-11-27T18:04:37.596Z"
+      }
+    },
+    {
+      "id": "gansu",
+      "name": "甘肃省图书馆·超星古籍书目平台",
+      "nameEn": "Gansu Provincial Library - Chaoxing Ancient Books Catalog",
+      "region": "甘肃",
+      "category": "古籍书目",
+      "priority": 2,
+      "status": "candidate",
+      "access": "anonymous",
+      "homepage": "http://wisdom.chaoxing.com/newwisdom/doordatabase/databasedetail.html?wfwfid=145952&pageId=51729&id=70425",
+      "capabilities": [
+        "browse"
+      ],
+      "adapter": "none",
+      "adapterNote": "仅书目元数据，全文为超星体系需账号。",
+      "license": "书目元数据开放",
+      "rightsNote": "书目公开，全文另有授权。",
+      "effort": "0.5-1 人日",
+      "addedAt": "2026-11-28",
+      "health": {
+        "ok": true,
+        "httpStatus": 200,
+        "latencyMs": 405,
+        "checkedAt": "2026-11-27T18:04:37.596Z"
       }
     },
     {
@@ -175,8 +230,139 @@
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 116,
-        "checkedAt": "2026-11-27T15:54:23.311Z"
+        "latencyMs": 97,
+        "checkedAt": "2026-11-27T18:04:37.596Z"
+      }
+    },
+    {
+      "id": "shanghai",
+      "name": "上海图书馆·开放数据接口",
+      "nameEn": "Shanghai Library - Open Data API",
+      "region": "上海",
+      "category": "书目元数据",
+      "priority": 2,
+      "status": "candidate",
+      "access": "anonymous",
+      "homepage": "https://opendata.library.sh.cn/",
+      "capabilities": [
+        "browse"
+      ],
+      "adapter": "none",
+      "adapterNote": "仅元数据层可匿名；全文需读者证。",
+      "license": "开放数据许可",
+      "rightsNote": "开放数据仅供元数据使用；全文需读者证激活。",
+      "effort": "1-2 人日",
+      "addedAt": "2026-11-28",
+      "health": {
+        "ok": true,
+        "httpStatus": 200,
+        "latencyMs": 132,
+        "checkedAt": "2026-11-27T18:04:37.596Z"
+      }
+    },
+    {
+      "id": "yunnan",
+      "name": "云南省图书馆·云南古籍数字图书馆",
+      "nameEn": "Yunnan Provincial Library - Digital Ancient Books",
+      "region": "云南",
+      "category": "古籍/地方文献",
+      "priority": 2,
+      "status": "candidate",
+      "access": "registration",
+      "homepage": "https://msq.ynlib.cn/",
+      "capabilities": [
+        "browse",
+        "page-image"
+      ],
+      "adapter": "none",
+      "adapterNote": "需注册读者账号；服务器 CR/LF 异常致 PowerShell Invoke-WebRequest 报协议冲突，须用 curl。",
+      "license": "公版古籍/地方文献",
+      "rightsNote": "实名注册后方可访问；数字化资源为图书馆自有数据。",
+      "effort": "2-3 人日（含账号注册流程处理）",
+      "addedAt": "2026-11-28",
+      "health": {
+        "ok": true,
+        "httpStatus": 200,
+        "latencyMs": 391,
+        "checkedAt": "2026-11-27T18:04:37.596Z"
+      }
+    },
+    {
+      "id": "henan",
+      "name": "河南省图书馆·公共数字资源",
+      "nameEn": "Henan Provincial Library - Public Digital Resources",
+      "region": "河南",
+      "category": "音视频/综合",
+      "priority": 3,
+      "status": "candidate",
+      "access": "anonymous",
+      "homepage": "https://www.henanlib.com/",
+      "capabilities": [
+        "browse"
+      ],
+      "adapter": "none",
+      "adapterNote": "API 零鉴权但以音视频为主，书籍类内容少。",
+      "license": "馆藏公开资源",
+      "rightsNote": "公众可访问。",
+      "effort": "0.5-1 人日",
+      "addedAt": "2026-11-28",
+      "health": {
+        "ok": true,
+        "httpStatus": 200,
+        "latencyMs": 384,
+        "checkedAt": "2026-11-27T18:04:37.596Z"
+      }
+    },
+    {
+      "id": "hubei",
+      "name": "湖北省图书馆·公共数字资源",
+      "nameEn": "Hubei Provincial Library - Public Digital Resources",
+      "region": "湖北",
+      "category": "综合",
+      "priority": 3,
+      "status": "candidate",
+      "access": "sso",
+      "homepage": "https://www.library.hb.cn/portal/public/dataResource/list.do?page=1&limit=5",
+      "capabilities": [
+        "browse"
+      ],
+      "adapter": "none",
+      "adapterNote": "书目可匿名，全文需 SSO。",
+      "license": "馆藏公开资源",
+      "rightsNote": "全文需读者证登录。",
+      "effort": "0.5-1 人日",
+      "addedAt": "2026-11-28",
+      "health": {
+        "ok": true,
+        "httpStatus": 200,
+        "latencyMs": 224,
+        "checkedAt": "2026-11-27T18:04:37.596Z"
+      }
+    },
+    {
+      "id": "qinhai",
+      "name": "青海省图书馆·青海方志",
+      "nameEn": "Qinghai Provincial Library - Local Gazetteers",
+      "region": "青海",
+      "category": "方志",
+      "priority": 3,
+      "status": "candidate",
+      "access": "anonymous",
+      "homepage": "http://crrs.renrentong.cn/qhfz/index.html",
+      "capabilities": [
+        "browse"
+      ],
+      "adapter": "none",
+      "adapterNote": "静态 HTML 站点，逐页解析成本高。",
+      "license": "方志公版内容",
+      "rightsNote": "公开可访问。",
+      "effort": "1-2 人日",
+      "addedAt": "2026-11-28",
+      "health": {
+        "ok": true,
+        "httpStatus": 200,
+        "latencyMs": 2147,
+        "checkedAt": "2026-11-27T18:04:37.596Z"
       }
     }
   ]

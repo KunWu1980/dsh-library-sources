@@ -1,0 +1,24 @@
+{
+  "id": "chongqing",
+  "name": "重庆·北碚古籍全文检索平台",
+  "nameEn": "Chongqing Beibei Ancient Books Full-text Search",
+  "region": "重庆",
+  "category": "古籍",
+  "priority": 2,
+  "status": "candidate",
+  "access": "anonymous",
+  "homepage": "https://www.cqlib.cn/",
+  "description": "在线 9 部/406 册/43972 筒子叶，原文影印 + 文本对照 + 全文检索，2026-05 试用开通，免费。",
+  "capabilities": ["search", "browse", "page-image", "ocr-text"],
+  "adapter": "none",
+  "adapterNote": "试用平台，端点待逆向。",
+  "license": "公版古籍",
+  "rightsNote": "免费试用开放。",
+  "probe": {
+    "method": "GET",
+    "url": "https://www.cqlib.cn/",
+    "expectStatus": 200
+  },
+  "effort": "1-2 人日",
+  "addedAt": "2026-11-28"
+}

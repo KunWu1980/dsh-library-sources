@@ -1,0 +1,24 @@
+{
+  "id": "qinhai",
+  "name": "青海省图书馆·青海方志",
+  "nameEn": "Qinghai Provincial Library - Local Gazetteers",
+  "region": "青海",
+  "category": "方志",
+  "priority": 3,
+  "status": "candidate",
+  "access": "anonymous",
+  "homepage": "http://crrs.renrentong.cn/qhfz/index.html",
+  "description": "青海方志静态 HTML 平台，逐本文档可匿名访问。",
+  "capabilities": ["browse"],
+  "adapter": "none",
+  "adapterNote": "静态 HTML 站点，逐页解析成本高。",
+  "license": "方志公版内容",
+  "rightsNote": "公开可访问。",
+  "probe": {
+    "method": "GET",
+    "url": "http://crrs.renrentong.cn/qhfz/index.html",
+    "expectStatus": 200
+  },
+  "effort": "1-2 人日",
+  "addedAt": "2026-11-28"
+}

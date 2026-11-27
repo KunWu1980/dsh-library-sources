@@ -1,0 +1,24 @@
+{
+  "id": "hubei",
+  "name": "湖北省图书馆·公共数字资源",
+  "nameEn": "Hubei Provincial Library - Public Digital Resources",
+  "region": "湖北",
+  "category": "综合",
+  "priority": 3,
+  "status": "candidate",
+  "access": "sso",
+  "homepage": "https://www.library.hb.cn/portal/public/dataResource/list.do?page=1&limit=5",
+  "description": "数据资源接口匿名 200，count=205，但全文入口 internetUrl1=/portal/sso/login.do，需 SSO 登录。",
+  "capabilities": ["browse"],
+  "adapter": "none",
+  "adapterNote": "书目可匿名，全文需 SSO。",
+  "license": "馆藏公开资源",
+  "rightsNote": "全文需读者证登录。",
+  "probe": {
+    "method": "GET",
+    "url": "https://www.library.hb.cn/portal/public/dataResource/list.do?page=1&limit=5",
+    "expectStatus": 200
+  },
+  "effort": "0.5-1 人日",
+  "addedAt": "2026-11-28"
+}

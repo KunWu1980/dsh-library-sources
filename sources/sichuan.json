@@ -11,7 +11,7 @@
   "description": "2025-10 上线免费开放，珍贵古籍 141 部 1636 册（国名录 108 部 1315 册/省名录 127 部 1523 册/双重 94 部 1202 册），四部分类+多信息筛选+题名/责任者/版本/全文高级检索，支持原文图像/原文文本/图文展示。镇馆明《洪武南藏》、最早巴蜀方志《华阳国志》十二卷、《陈老莲水浒叶子》、《茶经》三卷。",
   "capabilities": ["search", "browse", "page-image", "ocr-text"],
   "adapter": "none",
-  "adapterNote": "平台单一 JS /assets/js/v2.js?v=2026011508（len 12788），endpoint 待逆向。",
+  "adapterNote": "发现为超星(wisweb) SSR 平台：主站页面 /mhssr2/ 返回 1.3MB SSR 文档，/v2/p/<id>.json 返回「参数解密错误」50x，页面数据由 __NUXT__ 内嵌（含《洪武南藏》条目），真实 API 需 Chaoxing 客户端 SDK 加密参数，无法匿名直连——需本地截获浏览器会话或放弃直连方向。",
   "license": "公版古籍",
   "rightsNote": "免费开放。",
   "probe": {

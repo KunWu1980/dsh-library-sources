@@ -43,13 +43,20 @@ scripts/build-index.mjs  合并源数据 + 巡检结果 → dist/sources.json
 | id | 地区 | 类别 | 状态 | 适配器 |
 | --- | --- | --- | --- | --- |
 | nlc | 全国 | 民国地方文献 | active | 内置 nlc.js |
+| guangdong | 广东 | 古籍/华侨报刊 | active | 内置 gd.js |
+| shaanxi | 陕西 | 古籍/方志/民国报纸 | active | 内置 sx.js |
 | jiangsu | 江苏 | 古籍 | candidate | 待实现（API 需 CryptoJS 签名） |
-| guangdong | 广东 | 古籍/华侨报刊 | candidate | 待实现（元数据 API 公开） |
-| shaanxi | 陕西 | 古籍/方志/民国报纸 | candidate | 待实现（Vue SPA） |
-| sichuan | 四川 | 古籍 | candidate | 待实现（单 JS） |
+| sichuan | 四川 | 古籍 | candidate | 超星(wisweb) SSR，参数加密，无法匿名直连 |
 | hunan | 湖南 | 古籍 | candidate | 待实现（AES + 签名） |
+| yunnan | 云南 | 古籍/地方文献 | candidate | 需注册；Node fetch 失败、curl 可通（已加回退） |
+| chongqing | 重庆 | 古籍 | candidate | 试用平台，端点待逆向 |
+| gansu | 甘肃 | 古籍书目 | candidate | 超星 wisdom 书目层开放，全文需账号 |
+| shanghai | 上海 | 书目元数据 | candidate | 开放数据接口，全文需读者证 |
+| henan | 河南 | 音视频/综合 | candidate | API 零鉴权但书少 |
+| hubei | 湖北 | 综合 | candidate | 书目匿名、全文 SSO |
+| qinhai | 青海 | 方志 | candidate | 静态 HTML |
 
-更多省份（云南、重庆、甘肃、青海、上海、湖北、河南、江西……）见原始调研，待按优先级逐条录入。
+> 状态解释：`active` = 插件已内置适配器、可直接多馆切换；`candidate` = 源已登记、周检正常、适配器待实现或受限于鉴权/加密（`adapterNote` 给出了技术要点）。
 
 ## 使用方法
 

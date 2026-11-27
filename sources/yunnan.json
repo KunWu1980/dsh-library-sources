@@ -1,0 +1,24 @@
+{
+  "id": "yunnan",
+  "name": "云南省图书馆·云南古籍数字图书馆",
+  "nameEn": "Yunnan Provincial Library - Digital Ancient Books",
+  "region": "云南",
+  "category": "古籍/地方文献",
+  "priority": 2,
+  "status": "candidate",
+  "access": "registration",
+  "homepage": "https://msq.ynlib.cn/",
+  "description": "2023-01 第七次联合发布善本 63 部 381 册/50604 拍；自 2014 年至今数字化 2000 余种 4651 册地方文献、863 部 3682 册古籍善本、1626 种 6564 拍拓片，累计 751 部 3228 册。需注册（读者卡或实名制）方可阅读。",
+  "capabilities": ["browse", "page-image"],
+  "adapter": "none",
+  "adapterNote": "需注册读者账号；服务器 CR/LF 异常致 PowerShell Invoke-WebRequest 报协议冲突，须用 curl。",
+  "license": "公版古籍/地方文献",
+  "rightsNote": "实名注册后方可访问；数字化资源为图书馆自有数据。",
+  "probe": {
+    "method": "GET",
+    "url": "https://msq.ynlib.cn/",
+    "expectStatus": 200
+  },
+  "effort": "2-3 人日（含账号注册流程处理）",
+  "addedAt": "2026-11-28"
+}

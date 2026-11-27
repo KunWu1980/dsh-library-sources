@@ -8,6 +8,7 @@
 import { readdir, readFile, writeFile } from 'node:fs/promises';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { execFileSync } from 'node:child_process';
 
 const ROOT = dirname(fileURLToPath(import.meta.url)).replace(/[\\/]scripts$/, '');
 const SOURCES_DIR = join(ROOT, 'sources');
@@ -52,9 +53,38 @@ async function probeOne(source) {
       ...(ok ? {} : { error: `unexpected status ${res.status} (expected ${expect})` }),
     };
   } catch (e) {
-    return { ok: false, error: `${e.name || 'Error'}: ${e.message}`, latencyMs: Date.now() - started };
+    // Fallback: some sources (e.g. msq.ynlib.cn) reject Node's undici TLS/HTTP
+    // stack but answer curl fine (CR/LF + cert quirks). Try curl via execFileSync.
+    return curlProbe(source, TIMEOUT, started);
   } finally {
     clearTimeout(timer);
+  }
+}
+
+/**
+ * Probe via the system curl when Node fetch fails (see yunnan: CR/LF + cert quirks).
+ * GitHub Actions ubuntu-latest ships curl; Windows/macOS also bundle it.
+ */
+function curlProbe(source, timeoutMs, started) {
+  const p = source.probe || {};
+  if (!p.url) return { ok: false, error: 'no probe.url defined', latencyMs: Date.now() - started };
+  const args = ['-k', '-sS', '-o', process.platform === 'win32' ? 'NUL' : '/dev/null', '-w', '%{http_code}', '--max-time', String(Math.ceil(timeoutMs / 1000))];
+  if ((p.method || 'GET') === 'POST') args.push('-X', 'POST', '-H', 'Content-Type: application/json', '-d', JSON.stringify(p.body || {}));
+  args.push(p.url);
+  try {
+    const stdout = execFileSync('curl', args, { encoding: 'utf8', timeout: timeoutMs });
+    const code = Number(stdout.trim());
+    return {
+      ok: code === (p.expectStatus || 200),
+      httpStatus: code,
+      latencyMs: Date.now() - started,
+      bytes: 0,
+      contentType: '',
+      note: 'via curl fallback',
+      ...(code === (p.expectStatus || 200) ? {} : { error: `unexpected status ${code} (expected ${p.expectStatus || 200})` }),
+    };
+  } catch (e) {
+    return { ok: false, error: `curl: ${String(e.message || e).slice(0, 160)}`, latencyMs: Date.now() - started };
   }
 }
 

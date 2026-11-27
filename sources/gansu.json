@@ -1,0 +1,24 @@
+{
+  "id": "gansu",
+  "name": "甘肃省图书馆·超星古籍书目平台",
+  "nameEn": "Gansu Provincial Library - Chaoxing Ancient Books Catalog",
+  "region": "甘肃",
+  "category": "古籍书目",
+  "priority": 2,
+  "status": "candidate",
+  "access": "anonymous",
+  "homepage": "http://wisdom.chaoxing.com/newwisdom/doordatabase/databasedetail.html?wfwfid=145952&pageId=51729&id=70425",
+  "description": "2025-01 公开 2.2 万余部古籍书目（超星 wisdom 平台），书目/元数据层开放。",
+  "capabilities": ["browse"],
+  "adapter": "none",
+  "adapterNote": "仅书目元数据，全文为超星体系需账号。",
+  "license": "书目元数据开放",
+  "rightsNote": "书目公开，全文另有授权。",
+  "probe": {
+    "method": "GET",
+    "url": "http://wisdom.chaoxing.com/newwisdom/doordatabase/databasedetail.html?wfwfid=145952&pageId=51729&id=70425",
+    "expectStatus": 200
+  },
+  "effort": "0.5-1 人日",
+  "addedAt": "2026-11-28"
+}

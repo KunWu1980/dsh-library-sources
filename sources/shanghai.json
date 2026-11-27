@@ -1,0 +1,24 @@
+{
+  "id": "shanghai",
+  "name": "上海图书馆·开放数据接口",
+  "nameEn": "Shanghai Library - Open Data API",
+  "region": "上海",
+  "category": "书目元数据",
+  "priority": 2,
+  "status": "candidate",
+  "access": "anonymous",
+  "homepage": "https://opendata.library.sh.cn/",
+  "description": "opendata.library.sh.cn 提供开放数据接口（书目/元数据层）。数字资源主入口需电子读者证+到馆激活；gczy.library.sh.cn 412 反爬。",
+  "capabilities": ["browse"],
+  "adapter": "none",
+  "adapterNote": "仅元数据层可匿名；全文需读者证。",
+  "license": "开放数据许可",
+  "rightsNote": "开放数据仅供元数据使用；全文需读者证激活。",
+  "probe": {
+    "method": "GET",
+    "url": "https://opendata.library.sh.cn/",
+    "expectStatus": 200
+  },
+  "effort": "1-2 人日",
+  "addedAt": "2026-11-28"
+}
