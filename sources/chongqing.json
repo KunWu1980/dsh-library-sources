@@ -6,19 +6,19 @@
   "category": "古籍",
   "priority": 2,
   "status": "candidate",
-  "access": "anonymous",
+  "access": "account",
   "homepage": "https://www.cqlib.cn/",
   "description": "在线 9 部/406 册/43972 筒子叶，原文影印 + 文本对照 + 全文检索，2026-05 试用开通，免费。",
   "capabilities": ["search", "browse", "page-image", "ocr-text"],
   "adapter": "none",
-  "adapterNote": "试用平台，端点待逆向。",
+  "adapterNote": "2026-11-28 复查：平台需登录北碚图书馆官网读者账号后方能阅览（重庆图书馆官方文章『读者可登录图书馆官网免费阅览全部古籍』）；公开搜索引擎（Bing）检索不到平台独立 URL（beilib.com/bbtsg.cn/bblib.cn 等候选域名均连不通）。无匿名入口，暂不适合插件直连；保持 candidate 并标记 access=account。",
   "license": "公版古籍",
-  "rightsNote": "免费试用开放。",
+  "rightsNote": "免费试用开放，但需读者账号登录。",
   "probe": {
     "method": "GET",
     "url": "https://www.cqlib.cn/",
     "expectStatus": 200
   },
-  "effort": "1-2 人日",
+  "effort": "不适用（无匿名入口）",
   "addedAt": "2026-11-28"
 }
