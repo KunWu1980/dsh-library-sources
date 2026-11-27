@@ -28,6 +28,9 @@ jobs:
           git add status.json dist/sources.json
           if ! git diff --cached --quiet; then
             git commit -m "chore: weekly source probe $(date -u +%Y-%m-%d)"
+            # Rebase onto any concurrent commits (e.g. docs pushed mid-run)
+            # so the push is always fast-forwardable.
+            git pull --rebase origin main || true
             git push
           else
             echo "No changes to commit"
