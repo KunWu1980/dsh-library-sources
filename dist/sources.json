@@ -2,10 +2,10 @@
   "schema": 1,
   "name": "dsh-library-sources",
   "description": "国内图书馆开放/免版权书籍源索引，供 DSH 书架插件在线图书馆同步使用",
-  "updatedAt": "2026-11-27T16:20:22.314Z",
+  "updatedAt": "2026-11-27T17:49:32.601Z",
   "fetchedAt": "2026-11-27T15:54:23.311Z",
   "count": 6,
-  "activeCount": 2,
+  "activeCount": 3,
   "sources": [
     {
       "id": "nlc",
@@ -99,20 +99,19 @@
       "region": "陕西",
       "category": "古籍/方志/民国报纸",
       "priority": 1,
-      "status": "candidate",
+      "status": "active",
       "access": "anonymous",
       "homepage": "https://lswxsjk.sxlib.org.cn/home",
       "capabilities": [
         "search",
         "browse",
-        "page-image",
-        "ocr-text"
+        "page-image"
       ],
-      "adapter": "none",
-      "adapterNote": "Vue SPA，HTML 含 /css/chunk-*.css 与 /js/chunk-*.js + /js/app.js；逐页 endpoint 待逆向。",
+      "adapter": "builtin:sx",
+      "adapterNote": "已接入（图片适配器）：GET /ancientshaanxi/homePage/getRareAll（104 部：国家名录 48 + 省名录 56）；/homeBook/bookWholeDetail 取元数据；/homeBook/bookVolumeAll + /homeBook/bookPageList 逐卷展平页码；图片直链 /ancientshaanxi/whole/<W>/<V>/watermark/<NNNN>.jpg（watermarkThumbnail 换 watermark 得原图）。平台暂未开放 OCR 文本，纯图片阅读。",
       "license": "公版古籍/民国文献",
       "rightsNote": "面向社会公众开放服务，匿名浏览。",
-      "effort": "2-3 人日",
+      "effort": "已接入（图片适配器）",
       "addedAt": "2026-11-27",
       "health": {
         "ok": true,
