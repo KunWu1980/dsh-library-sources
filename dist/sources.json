@@ -2,8 +2,8 @@
   "schema": 1,
   "name": "dsh-library-sources",
   "description": "国内图书馆开放/免版权书籍源索引，供 DSH 书架插件在线图书馆同步使用",
-  "updatedAt": "2026-11-27T20:57:54.090Z",
-  "fetchedAt": "2026-11-27T20:52:24.188Z",
+  "updatedAt": "2026-11-27T21:02:45.558Z",
+  "fetchedAt": "2026-11-27T21:02:25.943Z",
   "count": 30,
   "activeCount": 7,
   "sources": [
@@ -31,8 +31,8 @@
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 2305,
-        "checkedAt": "2026-11-27T20:52:24.188Z"
+        "latencyMs": 257,
+        "checkedAt": "2026-11-27T21:02:25.943Z"
       }
     },
     {
@@ -57,11 +57,10 @@
       "effort": "已接入（图片适配器，2026-11-28）",
       "addedAt": "2026-11-28",
       "health": {
-        "ok": false,
-        "httpStatus": null,
-        "latencyMs": 385,
-        "checkedAt": "2026-11-27T20:52:24.188Z",
-        "error": "curl: Command failed: curl -k -sS -o /dev/null -w %{http_code} --max-time 25 http://183.63.187.59/\ncurl: (7) Failed to connect to 183.63.187.59 port 80 after 187 ms: "
+        "ok": true,
+        "httpStatus": 200,
+        "latencyMs": 2388,
+        "checkedAt": "2026-11-27T21:02:25.943Z"
       }
     },
     {
@@ -88,8 +87,8 @@
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 2223,
-        "checkedAt": "2026-11-27T20:52:24.188Z"
+        "latencyMs": 281,
+        "checkedAt": "2026-11-27T21:02:25.943Z"
       }
     },
     {
@@ -114,11 +113,10 @@
       "effort": "已接入（图片适配器）",
       "addedAt": "2026-11-27",
       "health": {
-        "ok": false,
-        "httpStatus": null,
-        "latencyMs": 35153,
-        "checkedAt": "2026-11-27T20:52:24.188Z",
-        "error": "curl: spawnSync curl ETIMEDOUT"
+        "ok": true,
+        "httpStatus": 200,
+        "latencyMs": 287,
+        "checkedAt": "2026-11-27T21:02:25.943Z"
       }
     },
     {
@@ -145,8 +143,8 @@
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 831,
-        "checkedAt": "2026-11-27T20:52:24.188Z"
+        "latencyMs": 85,
+        "checkedAt": "2026-11-27T21:02:25.943Z"
       }
     },
     {
@@ -172,11 +170,10 @@
       "geoNote": "2026-11-27 实测：该站从 GitHub Actions 海外 Runner 不可达（curl ETIMEDOUT 35s），从国内网络可达（200/1.5s）。属地域封锁；周度巡检请在境内网络运行，或接受海外 Runner 将其标记为 unreachable。",
       "addedAt": "2026-11-27",
       "health": {
-        "ok": false,
-        "httpStatus": null,
-        "latencyMs": 35498,
-        "checkedAt": "2026-11-27T20:52:24.188Z",
-        "error": "curl: spawnSync curl ETIMEDOUT"
+        "ok": true,
+        "httpStatus": 200,
+        "latencyMs": 463,
+        "checkedAt": "2026-11-27T21:02:25.943Z"
       }
     },
     {
@@ -202,11 +199,10 @@
       "effort": "2-3 人日",
       "addedAt": "2026-11-27",
       "health": {
-        "ok": false,
-        "httpStatus": null,
-        "latencyMs": 35051,
-        "checkedAt": "2026-11-27T20:52:24.188Z",
-        "error": "curl: spawnSync curl ETIMEDOUT"
+        "ok": true,
+        "httpStatus": 200,
+        "latencyMs": 194,
+        "checkedAt": "2026-11-27T21:02:25.943Z"
       }
     },
     {
@@ -234,8 +230,8 @@
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 1329,
-        "checkedAt": "2026-11-27T20:52:24.188Z"
+        "latencyMs": 164,
+        "checkedAt": "2026-11-27T21:02:25.943Z"
       }
     },
     {
@@ -260,8 +256,8 @@
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 1163,
-        "checkedAt": "2026-11-27T20:52:24.188Z"
+        "latencyMs": 201,
+        "checkedAt": "2026-11-27T21:02:25.943Z"
       }
     },
     {
@@ -290,8 +286,8 @@
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 1054,
-        "checkedAt": "2026-11-27T20:52:24.188Z"
+        "latencyMs": 125,
+        "checkedAt": "2026-11-27T21:02:25.943Z"
       }
     },
     {
@@ -316,8 +312,8 @@
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 1811,
-        "checkedAt": "2026-11-27T20:52:24.188Z"
+        "latencyMs": 166,
+        "checkedAt": "2026-11-27T21:02:25.943Z"
       }
     },
     {
@@ -341,11 +337,11 @@
       "effort": "不适用（无匿名入口，已确认需账号）",
       "addedAt": "2026-11-28",
       "health": {
-        "ok": false,
-        "httpStatus": null,
-        "latencyMs": 2618,
-        "checkedAt": "2026-11-27T20:52:24.188Z",
-        "error": "curl: Command failed: curl -k -sS -o /dev/null -w %{http_code} --max-time 25 https://msq.ynlib.cn/\ncurl: (56) OpenSSL SSL_read: OpenSSL/3.5.5: error:0A000126:SSL rout"
+        "ok": true,
+        "httpStatus": 200,
+        "latencyMs": 349,
+        "checkedAt": "2026-11-27T21:02:25.943Z",
+        "note": "via curl fallback"
       }
     },
     {
@@ -356,23 +352,22 @@
       "category": "门户/综合",
       "priority": 3,
       "status": "candidate",
-      "access": "unknown",
-      "homepage": "https://www.ahlib.com/",
+      "access": "registration",
+      "homepage": "https://www.ycfw.ahlib.com/",
       "capabilities": [
         "browse"
       ],
       "adapter": "none",
-      "adapterNote": "2026-11-28 省级门户普查：门户本机探测不可达（HTTP fetch failed）。门户不可达（https 与 http 均 fetch 失败）。",
+      "adapterNote": "2026-11-28 复测：主站不可达，远程服务平台 https://www.ycfw.ahlib.com/ HTTP 200（鉴权代理）。全文资源需读者账号。",
       "license": "视具体资源而定",
       "rightsNote": "全文资源通常需读者证/实名注册或馆内访问。",
       "effort": "0.5-1 人日（视资源形态）",
       "addedAt": "2026-11-28",
       "health": {
-        "ok": false,
-        "httpStatus": null,
-        "latencyMs": 17351,
-        "checkedAt": "2026-11-27T20:52:24.188Z",
-        "error": "curl: Command failed: curl -k -sS -o /dev/null -w %{http_code} --max-time 25 https://www.ahlib.com/\ncurl: (6) Could not resolve host: www.ahlib.com\n"
+        "ok": true,
+        "httpStatus": 200,
+        "latencyMs": 289,
+        "checkedAt": "2026-11-27T21:02:25.943Z"
       }
     },
     {
@@ -397,8 +392,8 @@
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 1093,
-        "checkedAt": "2026-11-27T20:52:24.188Z"
+        "latencyMs": 193,
+        "checkedAt": "2026-11-27T21:02:25.943Z"
       }
     },
     {
@@ -409,23 +404,22 @@
       "category": "门户/综合",
       "priority": 3,
       "status": "candidate",
-      "access": "unknown",
-      "homepage": "https://www.gxlib.org.cn/",
+      "access": "registration",
+      "homepage": "http://www.gxlib.org/",
       "capabilities": [
         "browse"
       ],
       "adapter": "none",
-      "adapterNote": "2026-11-28 省级门户普查：门户本机探测不可达（HTTP fetch failed）。门户不可达（http/https 均失败）。核心资源走 SSO/读者证。",
+      "adapterNote": "2026-11-28 复测：原域名不可达，备用官方入口 http://www.gxlib.org/ 可达（HTTP 200）。全文资源需读者账号。",
       "license": "视具体资源而定",
       "rightsNote": "全文资源通常需读者证/实名注册或馆内访问。",
       "effort": "0.5-1 人日（视资源形态）",
       "addedAt": "2026-11-28",
       "health": {
-        "ok": false,
-        "httpStatus": null,
-        "latencyMs": 1077,
-        "checkedAt": "2026-11-27T20:52:24.188Z",
-        "error": "curl: Command failed: curl -k -sS -o /dev/null -w %{http_code} --max-time 25 https://www.gxlib.org.cn/\ncurl: (35) TLS connect error: error:0A000152:SSL routines::unsa"
+        "ok": true,
+        "httpStatus": 200,
+        "latencyMs": 549,
+        "checkedAt": "2026-11-27T21:02:25.943Z"
       }
     },
     {
@@ -450,8 +444,8 @@
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 2408,
-        "checkedAt": "2026-11-27T20:52:24.188Z"
+        "latencyMs": 634,
+        "checkedAt": "2026-11-27T21:02:25.943Z"
       }
     },
     {
@@ -476,8 +470,8 @@
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 1508,
-        "checkedAt": "2026-11-27T20:52:24.188Z"
+        "latencyMs": 189,
+        "checkedAt": "2026-11-27T21:02:25.943Z"
       }
     },
     {
@@ -500,11 +494,10 @@
       "effort": "0.5-1 人日（视资源形态）",
       "addedAt": "2026-11-28",
       "health": {
-        "ok": false,
-        "httpStatus": 403,
-        "latencyMs": 1654,
-        "checkedAt": "2026-11-27T20:52:24.188Z",
-        "error": "unexpected status 403 (expected 200)"
+        "ok": true,
+        "httpStatus": 200,
+        "latencyMs": 583,
+        "checkedAt": "2026-11-27T21:02:25.943Z"
       }
     },
     {
@@ -527,11 +520,10 @@
       "effort": "0.5-1 人日（视资源形态）",
       "addedAt": "2026-11-28",
       "health": {
-        "ok": false,
-        "httpStatus": null,
-        "latencyMs": 35496,
-        "checkedAt": "2026-11-27T20:52:24.188Z",
-        "error": "curl: spawnSync curl ETIMEDOUT"
+        "ok": true,
+        "httpStatus": 200,
+        "latencyMs": 226,
+        "checkedAt": "2026-11-27T21:02:25.943Z"
       }
     },
     {
@@ -556,8 +548,8 @@
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 1332,
-        "checkedAt": "2026-11-27T20:52:24.188Z"
+        "latencyMs": 369,
+        "checkedAt": "2026-11-27T21:02:25.943Z"
       }
     },
     {
@@ -582,35 +574,34 @@
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 1787,
-        "checkedAt": "2026-11-27T20:52:24.188Z"
+        "latencyMs": 207,
+        "checkedAt": "2026-11-27T21:02:25.943Z"
       }
     },
     {
       "id": "jiangxi",
-      "name": "江西省图书馆",
+      "name": "江西省图书馆·远程服务",
       "nameEn": "Jiangxi Provincial Library",
       "region": "江西",
       "category": "门户/综合",
       "priority": 3,
       "status": "candidate",
-      "access": "unknown",
-      "homepage": "http://www.jxlib.gov.cn/",
+      "access": "registration",
+      "homepage": "https://cs.jxlibrary.net/",
       "capabilities": [
         "browse"
       ],
       "adapter": "none",
-      "adapterNote": "2026-11-28 省级门户普查：门户本机探测不可达（HTTP fetch failed）。门户不可达（本机 fetch 失败）。自建\"江右文库\"资源需登录。",
+      "adapterNote": "2026-11-28 复测：原域名不可达，备用官方入口 https://cs.jxlibrary.net/ 可达（HTTP 200）。全文资源需读者账号。",
       "license": "视具体资源而定",
       "rightsNote": "全文资源通常需读者证/实名注册或馆内访问。",
       "effort": "0.5-1 人日（视资源形态）",
       "addedAt": "2026-11-28",
       "health": {
-        "ok": false,
-        "httpStatus": null,
-        "latencyMs": 294,
-        "checkedAt": "2026-11-27T20:52:24.188Z",
-        "error": "curl: Command failed: curl -k -sS -o /dev/null -w %{http_code} --max-time 25 http://www.jxlib.gov.cn/\ncurl: (6) Could not resolve host: www.jxlib.gov.cn\n"
+        "ok": true,
+        "httpStatus": 200,
+        "latencyMs": 148,
+        "checkedAt": "2026-11-27T21:02:25.943Z"
       }
     },
     {
@@ -622,22 +613,22 @@
       "priority": 3,
       "status": "candidate",
       "access": "unknown",
-      "homepage": "http://www.jllib.cn/",
+      "homepage": "https://www.jllib.com/",
       "capabilities": [
         "browse"
       ],
       "adapter": "none",
-      "adapterNote": "2026-11-28 省级门户普查：门户本机探测不可达（HTTP fetch failed）。门户不可达（本机 fetch 失败）。",
+      "adapterNote": "2026-11-28 复测：jllib.cn 超时、jllib.com returns 400/SSL 握手失败，两条域名均无法稳定访问，待后续复测。",
       "license": "视具体资源而定",
       "rightsNote": "全文资源通常需读者证/实名注册或馆内访问。",
       "effort": "0.5-1 人日（视资源形态）",
       "addedAt": "2026-11-28",
       "health": {
         "ok": false,
-        "httpStatus": null,
-        "latencyMs": 35207,
-        "checkedAt": "2026-11-27T20:52:24.188Z",
-        "error": "curl: spawnSync curl ETIMEDOUT"
+        "httpStatus": 400,
+        "latencyMs": 58,
+        "checkedAt": "2026-11-27T21:02:25.943Z",
+        "error": "unexpected status 400 (expected 200)"
       }
     },
     {
@@ -660,11 +651,10 @@
       "effort": "0.5-1 人日（视资源形态）",
       "addedAt": "2026-11-28",
       "health": {
-        "ok": false,
-        "httpStatus": null,
-        "latencyMs": 35502,
-        "checkedAt": "2026-11-27T20:52:24.188Z",
-        "error": "curl: spawnSync curl ETIMEDOUT"
+        "ok": true,
+        "httpStatus": 200,
+        "latencyMs": 490,
+        "checkedAt": "2026-11-27T21:02:25.943Z"
       }
     },
     {
@@ -687,11 +677,10 @@
       "effort": "0.5-1 人日（视资源形态）",
       "addedAt": "2026-11-28",
       "health": {
-        "ok": false,
-        "httpStatus": null,
-        "latencyMs": 35500,
-        "checkedAt": "2026-11-27T20:52:24.188Z",
-        "error": "curl: spawnSync curl ETIMEDOUT"
+        "ok": true,
+        "httpStatus": 200,
+        "latencyMs": 242,
+        "checkedAt": "2026-11-27T21:02:25.943Z"
       }
     },
     {
@@ -714,11 +703,10 @@
       "effort": "0.5-1 人日（视资源形态）",
       "addedAt": "2026-11-28",
       "health": {
-        "ok": false,
-        "httpStatus": null,
-        "latencyMs": 35502,
-        "checkedAt": "2026-11-27T20:52:24.188Z",
-        "error": "curl: spawnSync curl ETIMEDOUT"
+        "ok": true,
+        "httpStatus": 200,
+        "latencyMs": 158,
+        "checkedAt": "2026-11-27T21:02:25.943Z"
       }
     },
     {
@@ -729,23 +717,22 @@
       "category": "门户/综合",
       "priority": 3,
       "status": "candidate",
-      "access": "unknown",
-      "homepage": "http://www.sdlib.com/",
+      "access": "registration",
+      "homepage": "http://www.sdlib.org.cn/",
       "capabilities": [
         "browse"
       ],
       "adapter": "none",
-      "adapterNote": "2026-11-28 省级门户普查：门户本机探测不可达（HTTP fetch failed）。门户不可达（http/https 均失败）。数字资源需读者证。",
+      "adapterNote": "2026-11-28 复测：原域名不可达，备用官方入口 http://www.sdlib.org.cn/ 可达（HTTP 200）。全文资源需读者账号。",
       "license": "视具体资源而定",
       "rightsNote": "全文资源通常需读者证/实名注册或馆内访问。",
       "effort": "0.5-1 人日（视资源形态）",
       "addedAt": "2026-11-28",
       "health": {
-        "ok": false,
-        "httpStatus": null,
-        "latencyMs": 465,
-        "checkedAt": "2026-11-27T20:52:24.188Z",
-        "error": "curl: Command failed: curl -k -sS -o /dev/null -w %{http_code} --max-time 25 http://www.sdlib.com/\ncurl: (6) Could not resolve host: www.sdlib.com\n"
+        "ok": true,
+        "httpStatus": 200,
+        "latencyMs": 177,
+        "checkedAt": "2026-11-27T21:02:25.943Z"
       }
     },
     {
@@ -762,17 +749,17 @@
         "browse"
       ],
       "adapter": "none",
-      "adapterNote": "2026-11-28 省级门户普查：门户本机探测不可达（HTTP 502）。门户 502 Bad Gateway（本机 2026-11-28 实测）。",
+      "adapterNote": "2026-11-28 复测：lib.sx.cn http/https 均 502，www.sxlib.com.cn EAI_AGAIN。服务不可用，待后续复测。",
       "license": "视具体资源而定",
       "rightsNote": "全文资源通常需读者证/实名注册或馆内访问。",
       "effort": "0.5-1 人日（视资源形态）",
       "addedAt": "2026-11-28",
       "health": {
         "ok": false,
-        "httpStatus": 403,
-        "latencyMs": 945,
-        "checkedAt": "2026-11-27T20:52:24.188Z",
-        "error": "unexpected status 403 (expected 200)"
+        "httpStatus": 502,
+        "latencyMs": 6088,
+        "checkedAt": "2026-11-27T21:02:25.943Z",
+        "error": "unexpected status 502 (expected 200)"
       }
     },
     {
@@ -783,23 +770,22 @@
       "category": "门户/综合",
       "priority": 3,
       "status": "candidate",
-      "access": "unknown",
-      "homepage": "http://www.tblib.org.cn/",
+      "access": "registration",
+      "homepage": "http://www.xzlib.org.cn/",
       "capabilities": [
         "browse"
       ],
       "adapter": "none",
-      "adapterNote": "2026-11-28 省级门户普查：门户本机探测不可达（HTTP fetch failed）。门户不可达（本机 fetch 失败）。",
+      "adapterNote": "2026-11-28 复测：原域名不可达，备用官方入口 http://www.xzlib.org.cn/ 可达（HTTP 200）。全文资源需读者账号。",
       "license": "视具体资源而定",
       "rightsNote": "全文资源通常需读者证/实名注册或馆内访问。",
       "effort": "0.5-1 人日（视资源形态）",
       "addedAt": "2026-11-28",
       "health": {
-        "ok": false,
-        "httpStatus": null,
-        "latencyMs": 529,
-        "checkedAt": "2026-11-27T20:52:24.188Z",
-        "error": "curl: Command failed: curl -k -sS -o /dev/null -w %{http_code} --max-time 25 http://www.tblib.org.cn/\ncurl: (6) Could not resolve host: www.tblib.org.cn\n"
+        "ok": true,
+        "httpStatus": 200,
+        "latencyMs": 2236,
+        "checkedAt": "2026-11-27T21:02:25.943Z"
       }
     },
     {
@@ -824,8 +810,8 @@
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 2751,
-        "checkedAt": "2026-11-27T20:52:24.188Z"
+        "latencyMs": 1627,
+        "checkedAt": "2026-11-27T21:02:25.943Z"
       }
     }
   ]
