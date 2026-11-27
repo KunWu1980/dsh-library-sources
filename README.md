@@ -38,25 +38,42 @@ scripts/build-index.mjs  合并源数据 + 巡检结果 → dist/sources.json
 | `license` / `rightsNote` | 版权边界 |
 | `effort` | 预估接入人日 |
 
-## 当前源清单
+## 当前源清单（30 源 · 7 已接入）
 
 | id | 地区 | 类别 | 状态 | 适配器 |
 | --- | --- | --- | --- | --- |
 | nlc | 全国 | 民国地方文献 | active | 内置 nlc.js |
 | guangdong | 广东 | 古籍/华侨报刊 | active | 内置 gd.js |
 | shaanxi | 陕西 | 古籍/方志/民国报纸 | active | 内置 sx.js |
-| jiangsu | 江苏 | 古籍 | candidate | 待实现（API 需 CryptoJS 签名） |
+| jiangsu | 江苏 | 古籍 | active | 内置 js.js |
+| hunan | 湖南 | 古籍 | active | 内置 hn.js |
+| baotu | 广东 | 清末民初画报 | active | 内置 bt.js |
+| qinhai | 青海 | 方志/地方史志 | active | 内置 qh.js |
 | sichuan | 四川 | 古籍 | candidate | 超星(wisweb) SSR，参数加密，无法匿名直连 |
-| hunan | 湖南 | 古籍 | candidate | 待实现（AES + 签名） |
-| yunnan | 云南 | 古籍/地方文献 | candidate | 需注册；Node fetch 失败、curl 可通（已加回退） |
-| chongqing | 重庆 | 古籍 | candidate | 试用平台，端点待逆向 |
+| yunnan | 云南 | 古籍/地方文献 | candidate | 需读者账号（mainSearch 拒绝匿名 JSON，阅读有登录守卫） |
+| chongqing | 重庆 | 古籍 | candidate | 需读者账号（无匿名入口） |
 | gansu | 甘肃 | 古籍书目 | candidate | 超星 wisdom 书目层开放，全文需账号 |
 | shanghai | 上海 | 书目元数据 | candidate | 开放数据接口，全文需读者证 |
-| henan | 河南 | 音视频/综合 | candidate | API 零鉴权但书少 |
+| henan | 河南 | 音视频/综合 | candidate | API 已下线（/api/public/henan/* 404），需重新逆向 |
 | hubei | 湖北 | 综合 | candidate | 书目匿名、全文 SSO |
-| qinhai | 青海 | 方志 | candidate | 静态 HTML |
+| hebei | 河北 | 门户/综合 | candidate | 门户可达，全文需读者证 |
+| neimenggu | 内蒙古 | 门户/综合 | candidate | 门户可达，全文需读者证 |
+| liaoning | 辽宁 | 门户/综合 | candidate | 门户可达，全文需读者证 |
+| heilongjiang | 黑龙江 | 门户/综合 | candidate | 门户可达 |
+| zhejiang | 浙江 | 门户/综合 | candidate | 门户可达，数字资源需读者证 |
+| fujian | 福建 | 门户/综合 | candidate | 门户可达，经 interlibSSO 馆内免登录 |
+| hainan | 海南 | 门户/综合 | candidate | 门户可达，核心资源走 SSO |
+| guizhou | 贵州 | 门户/综合 | candidate | 门户可达，晚清期刊等限馆内 |
+| ningxia | 宁夏 | 门户/综合 | candidate | 门户可达（资源少） |
+| shanxi | 山西 | 门户/综合 | candidate | 门户 502（2026-11-28 实测） |
+| jilin | 吉林 | 门户/综合 | candidate | 门户不可达（本机 DNS/超时） |
+| anhui | 安徽 | 门户/综合 | candidate | 门户不可达（本机 DNS/超时） |
+| jiangxi | 江西 | 门户/综合 | candidate | 门户不可达（DNS 解析失败） |
+| shandong | 山东 | 门户/综合 | candidate | 门户不可达（DNS 解析失败） |
+| guangxi | 广西 | 门户/综合 | candidate | 门户不可达（DNS 解析失败） |
+| xizang | 西藏 | 门户/综合 | candidate | 门户不可达（DNS 解析失败） |
 
-> 状态解释：`active` = 插件已内置适配器、可直接多馆切换；`candidate` = 源已登记、周检正常、适配器待实现或受限于鉴权/加密（`adapterNote` 给出了技术要点）。
+> 状态解释：`active` = 插件已内置适配器、可直接多馆切换；`candidate` = 源已登记、周检正常、适配器待实现或受限于鉴权/加密（`adapterNote` 给出了技术要点）。`access=registration/unknown` 的候选源通常仅门户可达或需读者证。
 
 ## 使用方法
 
