@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-27T18:04:37.596Z",
+  "generatedAt": "2026-11-27T18:07:36.996Z",
   "probe": {
     "timeoutMs": 25000,
-    "node": "v24.20.0"
+    "node": "v20.20.2"
   },
   "sources": {
     "chongqing": {
@@ -12,7 +12,7 @@
       "adapter": "none",
       "ok": true,
       "httpStatus": 200,
-      "latencyMs": 257,
+      "latencyMs": 1597,
       "bytes": 60131,
       "contentType": "text/html; charset=utf-8"
     },
@@ -23,7 +23,7 @@
       "adapter": "none",
       "ok": true,
       "httpStatus": 200,
-      "latencyMs": 405,
+      "latencyMs": 1160,
       "bytes": 142729,
       "contentType": "text/html;charset=UTF-8"
     },
@@ -34,7 +34,7 @@
       "adapter": "builtin:gd",
       "ok": true,
       "httpStatus": 200,
-      "latencyMs": 332,
+      "latencyMs": 5229,
       "bytes": 6854,
       "contentType": "application/json; charset=utf-8"
     },
@@ -45,7 +45,7 @@
       "adapter": "none",
       "ok": true,
       "httpStatus": 200,
-      "latencyMs": 384,
+      "latencyMs": 1141,
       "bytes": 98458,
       "contentType": "text/html;charset=UTF-8"
     },
@@ -56,7 +56,7 @@
       "adapter": "none",
       "ok": true,
       "httpStatus": 200,
-      "latencyMs": 224,
+      "latencyMs": 1474,
       "bytes": 3950,
       "contentType": "application/json"
     },
@@ -67,7 +67,7 @@
       "adapter": "none",
       "ok": true,
       "httpStatus": 200,
-      "latencyMs": 97,
+      "latencyMs": 1027,
       "bytes": 771,
       "contentType": "text/html"
     },
@@ -76,11 +76,9 @@
       "priority": 1,
       "sourceStatus": "candidate",
       "adapter": "none",
-      "ok": true,
-      "httpStatus": 200,
-      "latencyMs": 78,
-      "bytes": 3941,
-      "contentType": "text/html; charset=utf-8"
+      "ok": false,
+      "error": "curl: spawnSync curl ETIMEDOUT",
+      "latencyMs": 35511
     },
     "nlc": {
       "name": "国家图书馆·民国地方文献",
@@ -89,7 +87,7 @@
       "adapter": "builtin:nlc",
       "ok": true,
       "httpStatus": 200,
-      "latencyMs": 1251,
+      "latencyMs": 1800,
       "bytes": 1152,
       "contentType": "application/json"
     },
@@ -100,8 +98,8 @@
       "adapter": "none",
       "ok": true,
       "httpStatus": 200,
-      "latencyMs": 2147,
-      "bytes": 57066,
+      "latencyMs": 3433,
+      "bytes": 56935,
       "contentType": "text/html; charset=utf-8"
     },
     "shaanxi": {
@@ -109,11 +107,9 @@
       "priority": 1,
       "sourceStatus": "active",
       "adapter": "builtin:sx",
-      "ok": true,
-      "httpStatus": 200,
-      "latencyMs": 515,
-      "bytes": 3830,
-      "contentType": "application/json"
+      "ok": false,
+      "error": "curl: spawnSync curl ETIMEDOUT",
+      "latencyMs": 35500
     },
     "shanghai": {
       "name": "上海图书馆·开放数据接口",
@@ -122,7 +118,7 @@
       "adapter": "none",
       "ok": true,
       "httpStatus": 200,
-      "latencyMs": 132,
+      "latencyMs": 1896,
       "bytes": 140310,
       "contentType": "text/html"
     },
@@ -131,23 +127,18 @@
       "priority": 1,
       "sourceStatus": "candidate",
       "adapter": "none",
-      "ok": true,
-      "httpStatus": 200,
-      "latencyMs": 1202,
-      "bytes": 3282,
-      "contentType": "text/html;charset=UTF-8"
+      "ok": false,
+      "error": "curl: spawnSync curl ETIMEDOUT",
+      "latencyMs": 35500
     },
     "yunnan": {
       "name": "云南省图书馆·云南古籍数字图书馆",
       "priority": 2,
       "sourceStatus": "candidate",
       "adapter": "none",
-      "ok": true,
-      "httpStatus": 200,
-      "latencyMs": 391,
-      "bytes": 0,
-      "contentType": "",
-      "note": "via curl fallback"
+      "ok": false,
+      "error": "curl: Command failed: curl -k -sS -o /dev/null -w %{http_code} --max-time 25 https://msq.ynlib.cn/\ncurl: (56) OpenSSL SSL_read: OpenSSL/3.5.5: error:0A000126:SSL rout",
+      "latencyMs": 2028
     }
   }
 }
