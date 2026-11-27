@@ -2,8 +2,8 @@
   "schema": 1,
   "name": "dsh-library-sources",
   "description": "国内图书馆开放/免版权书籍源索引，供 DSH 书架插件在线图书馆同步使用",
-  "updatedAt": "2026-11-27T21:06:54.194Z",
-  "fetchedAt": "2026-11-27T21:06:34.920Z",
+  "updatedAt": "2026-11-27T21:15:48.529Z",
+  "fetchedAt": "2026-11-27T21:10:17.239Z",
   "count": 30,
   "activeCount": 7,
   "sources": [
@@ -31,8 +31,8 @@
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 233,
-        "checkedAt": "2026-11-27T21:06:34.920Z",
+        "latencyMs": 1732,
+        "checkedAt": "2026-11-27T21:10:17.239Z",
         "okStreak": 0
       }
     },
@@ -58,11 +58,12 @@
       "effort": "已接入（图片适配器，2026-11-28）",
       "addedAt": "2026-11-28",
       "health": {
-        "ok": true,
-        "httpStatus": 200,
-        "latencyMs": 2332,
-        "checkedAt": "2026-11-27T21:06:34.920Z",
-        "okStreak": 0
+        "ok": false,
+        "httpStatus": null,
+        "latencyMs": 379,
+        "checkedAt": "2026-11-27T21:10:17.239Z",
+        "okStreak": 1,
+        "error": "curl: Command failed: curl -k -sS -o /dev/null -w %{http_code} --max-time 25 http://183.63.187.59/\ncurl: (7) Failed to connect to 183.63.187.59 port 80 after 184 ms: "
       }
     },
     {
@@ -89,8 +90,8 @@
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 336,
-        "checkedAt": "2026-11-27T21:06:34.920Z",
+        "latencyMs": 1995,
+        "checkedAt": "2026-11-27T21:10:17.239Z",
         "okStreak": 0
       }
     },
@@ -116,11 +117,12 @@
       "effort": "已接入（图片适配器）",
       "addedAt": "2026-11-27",
       "health": {
-        "ok": true,
-        "httpStatus": 200,
-        "latencyMs": 80,
-        "checkedAt": "2026-11-27T21:06:34.920Z",
-        "okStreak": 0
+        "ok": false,
+        "httpStatus": null,
+        "latencyMs": 35055,
+        "checkedAt": "2026-11-27T21:10:17.239Z",
+        "okStreak": 1,
+        "error": "curl: spawnSync curl ETIMEDOUT"
       }
     },
     {
@@ -147,8 +149,8 @@
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 113,
-        "checkedAt": "2026-11-27T21:06:34.920Z",
+        "latencyMs": 903,
+        "checkedAt": "2026-11-27T21:10:17.239Z",
         "okStreak": 0
       }
     },
@@ -175,11 +177,12 @@
       "geoNote": "2026-11-27 实测：该站从 GitHub Actions 海外 Runner 不可达（curl ETIMEDOUT 35s），从国内网络可达（200/1.5s）。属地域封锁；周度巡检请在境内网络运行，或接受海外 Runner 将其标记为 unreachable。",
       "addedAt": "2026-11-27",
       "health": {
-        "ok": true,
-        "httpStatus": 200,
-        "latencyMs": 879,
-        "checkedAt": "2026-11-27T21:06:34.920Z",
-        "okStreak": 0
+        "ok": false,
+        "httpStatus": null,
+        "latencyMs": 35096,
+        "checkedAt": "2026-11-27T21:10:17.239Z",
+        "okStreak": 1,
+        "error": "curl: spawnSync curl ETIMEDOUT"
       }
     },
     {
@@ -205,11 +208,12 @@
       "effort": "2-3 人日",
       "addedAt": "2026-11-27",
       "health": {
-        "ok": true,
-        "httpStatus": 200,
-        "latencyMs": 168,
-        "checkedAt": "2026-11-27T21:06:34.920Z",
-        "okStreak": 0
+        "ok": false,
+        "httpStatus": null,
+        "latencyMs": 35188,
+        "checkedAt": "2026-11-27T21:10:17.239Z",
+        "okStreak": 1,
+        "error": "curl: spawnSync curl ETIMEDOUT"
       }
     },
     {
@@ -237,8 +241,8 @@
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 168,
-        "checkedAt": "2026-11-27T21:06:34.920Z",
+        "latencyMs": 1468,
+        "checkedAt": "2026-11-27T21:10:17.239Z",
         "okStreak": 0
       }
     },
@@ -264,8 +268,8 @@
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 197,
-        "checkedAt": "2026-11-27T21:06:34.920Z",
+        "latencyMs": 1083,
+        "checkedAt": "2026-11-27T21:10:17.239Z",
         "okStreak": 0
       }
     },
@@ -295,8 +299,8 @@
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 109,
-        "checkedAt": "2026-11-27T21:06:34.920Z",
+        "latencyMs": 971,
+        "checkedAt": "2026-11-27T21:10:17.239Z",
         "okStreak": 0
       }
     },
@@ -322,8 +326,8 @@
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 150,
-        "checkedAt": "2026-11-27T21:06:34.920Z",
+        "latencyMs": 1418,
+        "checkedAt": "2026-11-27T21:10:17.239Z",
         "okStreak": 0
       }
     },
@@ -348,12 +352,12 @@
       "effort": "不适用（无匿名入口，已确认需账号）",
       "addedAt": "2026-11-28",
       "health": {
-        "ok": true,
-        "httpStatus": 200,
-        "latencyMs": 374,
-        "checkedAt": "2026-11-27T21:06:34.920Z",
-        "okStreak": 0,
-        "note": "via curl fallback"
+        "ok": false,
+        "httpStatus": null,
+        "latencyMs": 2341,
+        "checkedAt": "2026-11-27T21:10:17.239Z",
+        "okStreak": 1,
+        "error": "curl: Command failed: curl -k -sS -o /dev/null -w %{http_code} --max-time 25 https://msq.ynlib.cn/\ncurl: (56) OpenSSL SSL_read: OpenSSL/3.5.5: error:0A000126:SSL rout"
       }
     },
     {
@@ -376,11 +380,12 @@
       "effort": "0.5-1 人日（视资源形态）",
       "addedAt": "2026-11-28",
       "health": {
-        "ok": true,
-        "httpStatus": 200,
-        "latencyMs": 393,
-        "checkedAt": "2026-11-27T21:06:34.920Z",
-        "okStreak": 0
+        "ok": false,
+        "httpStatus": null,
+        "latencyMs": 17094,
+        "checkedAt": "2026-11-27T21:10:17.239Z",
+        "okStreak": 1,
+        "error": "curl: Command failed: curl -k -sS -o /dev/null -w %{http_code} --max-time 25 https://www.ycfw.ahlib.com/\ncurl: (6) Could not resolve host: www.ycfw.ahlib.com\n"
       }
     },
     {
@@ -405,8 +410,8 @@
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 167,
-        "checkedAt": "2026-11-27T21:06:34.920Z",
+        "latencyMs": 1189,
+        "checkedAt": "2026-11-27T21:10:17.239Z",
         "okStreak": 0
       }
     },
@@ -430,11 +435,12 @@
       "effort": "0.5-1 人日（视资源形态）",
       "addedAt": "2026-11-28",
       "health": {
-        "ok": true,
-        "httpStatus": 200,
-        "latencyMs": 540,
-        "checkedAt": "2026-11-27T21:06:34.920Z",
-        "okStreak": 0
+        "ok": false,
+        "httpStatus": 401,
+        "latencyMs": 1021,
+        "checkedAt": "2026-11-27T21:10:17.239Z",
+        "okStreak": 1,
+        "error": "unexpected status 401 (expected 200)"
       }
     },
     {
@@ -459,8 +465,8 @@
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 590,
-        "checkedAt": "2026-11-27T21:06:34.920Z",
+        "latencyMs": 2053,
+        "checkedAt": "2026-11-27T21:10:17.239Z",
         "okStreak": 0
       }
     },
@@ -486,8 +492,8 @@
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 175,
-        "checkedAt": "2026-11-27T21:06:34.920Z",
+        "latencyMs": 1415,
+        "checkedAt": "2026-11-27T21:10:17.239Z",
         "okStreak": 0
       }
     },
@@ -511,11 +517,12 @@
       "effort": "0.5-1 人日（视资源形态）",
       "addedAt": "2026-11-28",
       "health": {
-        "ok": true,
-        "httpStatus": 200,
-        "latencyMs": 336,
-        "checkedAt": "2026-11-27T21:06:34.920Z",
-        "okStreak": 0
+        "ok": false,
+        "httpStatus": 403,
+        "latencyMs": 1602,
+        "checkedAt": "2026-11-27T21:10:17.239Z",
+        "okStreak": 1,
+        "error": "unexpected status 403 (expected 200)"
       }
     },
     {
@@ -538,11 +545,12 @@
       "effort": "0.5-1 人日（视资源形态）",
       "addedAt": "2026-11-28",
       "health": {
-        "ok": true,
-        "httpStatus": 200,
-        "latencyMs": 216,
-        "checkedAt": "2026-11-27T21:06:34.920Z",
-        "okStreak": 0
+        "ok": false,
+        "httpStatus": null,
+        "latencyMs": 35102,
+        "checkedAt": "2026-11-27T21:10:17.239Z",
+        "okStreak": 1,
+        "error": "curl: spawnSync curl ETIMEDOUT"
       }
     },
     {
@@ -567,8 +575,8 @@
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 332,
-        "checkedAt": "2026-11-27T21:06:34.920Z",
+        "latencyMs": 1030,
+        "checkedAt": "2026-11-27T21:10:17.239Z",
         "okStreak": 0
       }
     },
@@ -594,8 +602,8 @@
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 193,
-        "checkedAt": "2026-11-27T21:06:34.920Z",
+        "latencyMs": 1469,
+        "checkedAt": "2026-11-27T21:10:17.239Z",
         "okStreak": 0
       }
     },
@@ -619,11 +627,12 @@
       "effort": "0.5-1 人日（视资源形态）",
       "addedAt": "2026-11-28",
       "health": {
-        "ok": true,
-        "httpStatus": 200,
-        "latencyMs": 182,
-        "checkedAt": "2026-11-27T21:06:34.920Z",
-        "okStreak": 0
+        "ok": false,
+        "httpStatus": null,
+        "latencyMs": 35504,
+        "checkedAt": "2026-11-27T21:10:17.239Z",
+        "okStreak": 1,
+        "error": "curl: spawnSync curl ETIMEDOUT"
       }
     },
     {
@@ -648,9 +657,9 @@
       "health": {
         "ok": false,
         "httpStatus": 400,
-        "latencyMs": 81,
-        "checkedAt": "2026-11-27T21:06:34.920Z",
-        "okStreak": 1,
+        "latencyMs": 1303,
+        "checkedAt": "2026-11-27T21:10:17.239Z",
+        "okStreak": 2,
         "error": "unexpected status 400 (expected 200)"
       }
     },
@@ -674,11 +683,12 @@
       "effort": "0.5-1 人日（视资源形态）",
       "addedAt": "2026-11-28",
       "health": {
-        "ok": true,
-        "httpStatus": 200,
-        "latencyMs": 367,
-        "checkedAt": "2026-11-27T21:06:34.920Z",
-        "okStreak": 0
+        "ok": false,
+        "httpStatus": null,
+        "latencyMs": 35197,
+        "checkedAt": "2026-11-27T21:10:17.239Z",
+        "okStreak": 1,
+        "error": "curl: spawnSync curl ETIMEDOUT"
       }
     },
     {
@@ -701,11 +711,12 @@
       "effort": "0.5-1 人日（视资源形态）",
       "addedAt": "2026-11-28",
       "health": {
-        "ok": true,
-        "httpStatus": 200,
-        "latencyMs": 199,
-        "checkedAt": "2026-11-27T21:06:34.920Z",
-        "okStreak": 0
+        "ok": false,
+        "httpStatus": null,
+        "latencyMs": 35505,
+        "checkedAt": "2026-11-27T21:10:17.239Z",
+        "okStreak": 1,
+        "error": "curl: spawnSync curl ETIMEDOUT"
       }
     },
     {
@@ -728,11 +739,12 @@
       "effort": "0.5-1 人日（视资源形态）",
       "addedAt": "2026-11-28",
       "health": {
-        "ok": true,
-        "httpStatus": 200,
-        "latencyMs": 139,
-        "checkedAt": "2026-11-27T21:06:34.920Z",
-        "okStreak": 0
+        "ok": false,
+        "httpStatus": null,
+        "latencyMs": 35503,
+        "checkedAt": "2026-11-27T21:10:17.239Z",
+        "okStreak": 1,
+        "error": "curl: spawnSync curl ETIMEDOUT"
       }
     },
     {
@@ -757,8 +769,8 @@
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 216,
-        "checkedAt": "2026-11-27T21:06:34.920Z",
+        "latencyMs": 2625,
+        "checkedAt": "2026-11-27T21:10:17.239Z",
         "okStreak": 0
       }
     },
@@ -783,11 +795,11 @@
       "addedAt": "2026-11-28",
       "health": {
         "ok": false,
-        "httpStatus": 502,
-        "latencyMs": 6058,
-        "checkedAt": "2026-11-27T21:06:34.920Z",
-        "okStreak": 1,
-        "error": "unexpected status 502 (expected 200)"
+        "httpStatus": 403,
+        "latencyMs": 2388,
+        "checkedAt": "2026-11-27T21:10:17.239Z",
+        "okStreak": 2,
+        "error": "unexpected status 403 (expected 200)"
       }
     },
     {
@@ -812,8 +824,8 @@
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 2259,
-        "checkedAt": "2026-11-27T21:06:34.920Z",
+        "latencyMs": 618,
+        "checkedAt": "2026-11-27T21:10:17.239Z",
         "okStreak": 0
       }
     },
@@ -839,8 +851,8 @@
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 1533,
-        "checkedAt": "2026-11-27T21:06:34.920Z",
+        "latencyMs": 2957,
+        "checkedAt": "2026-11-27T21:10:17.239Z",
         "okStreak": 0
       }
     }
