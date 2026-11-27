@@ -53,8 +53,15 @@ async function probeOne(source) {
       ...(ok ? {} : { error: `unexpected status ${res.status} (expected ${expect})` }),
     };
   } catch (e) {
-    // Fallback: some sources (e.g. msq.ynlib.cn) reject Node's undici TLS/HTTP
-    // stack but answer curl fine (CR/LF + cert quirks). Try curl via execFileSync.
+    const msg = String((e && e.message) || e);
+    const timedOut = (e && e.name === 'AbortError') || /timed? ?out|abort/i.test(msg);
+    if (timedOut) {
+      // The source is slow/unreachable from this network — do NOT waste time on
+      // a curl fallback (e.g. shaanxi from GitHub US runners: ETIMEDOUT 35s).
+      return { ok: false, httpStatus: null, latencyMs: Date.now() - started, error: `fetch timeout after ${TIMEOUT}ms` };
+    }
+    // Non-timeout failure: some sources (e.g. msq.ynlib.cn) reject Node's
+    // undici TLS/HTTP stack but answer curl fine (CR/LF + cert quirks).
     return curlProbe(source, TIMEOUT, started);
   } finally {
     clearTimeout(timer);
@@ -84,7 +91,7 @@ function curlProbe(source, timeoutMs, started) {
       ...(code === (p.expectStatus || 200) ? {} : { error: `unexpected status ${code} (expected ${p.expectStatus || 200})` }),
     };
   } catch (e) {
-    return { ok: false, error: `curl: ${String(e.message || e).slice(0, 160)}`, latencyMs: Date.now() - started };
+    return { ok: false, httpStatus: null, error: `curl: ${String(e.message || e).slice(0, 160)}`, latencyMs: Date.now() - started };
   }
 }
 

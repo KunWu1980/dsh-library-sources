@@ -20,5 +20,6 @@
     "expectStatus": 200
   },
   "effort": "已接入（图片适配器）",
+  "geoNote": "2026-11-27 实测：该站从 GitHub Actions 海外 Runner 不可达（curl ETIMEDOUT 35s），从国内网络可达（200/1.5s）。属地域封锁；周度巡检请在境内网络运行，或接受海外 Runner 将其标记为 unreachable。",
   "addedAt": "2026-11-27"
 }

@@ -37,9 +37,10 @@ for (const file of files) {
     license: s.license,
     rightsNote: s.rightsNote,
     effort: s.effort,
+    geoNote: s.geoNote,
     addedAt: s.addedAt,
     health: live
-      ? { ok: live.ok, httpStatus: live.httpStatus, latencyMs: live.latencyMs, checkedAt: statusData.generatedAt }
+      ? { ok: live.ok, httpStatus: live.httpStatus, latencyMs: live.latencyMs, checkedAt: statusData.generatedAt, ...(live.error ? { error: live.error } : {}), ...(live.note ? { note: live.note } : {}) }
       : { ok: null, checkedAt: null },
   });
 }

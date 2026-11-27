@@ -2,8 +2,8 @@
   "schema": 1,
   "name": "dsh-library-sources",
   "description": "国内图书馆开放/免版权书籍源索引，供 DSH 书架插件在线图书馆同步使用",
-  "updatedAt": "2026-11-27T18:09:44.348Z",
-  "fetchedAt": "2026-11-27T18:07:36.996Z",
+  "updatedAt": "2026-11-27T18:15:00.095Z",
+  "fetchedAt": "2026-11-27T18:14:46.291Z",
   "count": 13,
   "activeCount": 3,
   "sources": [
@@ -31,8 +31,8 @@
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 1800,
-        "checkedAt": "2026-11-27T18:07:36.996Z"
+        "latencyMs": 209,
+        "checkedAt": "2026-11-27T18:14:46.291Z"
       }
     },
     {
@@ -59,8 +59,8 @@
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 5229,
-        "checkedAt": "2026-11-27T18:07:36.996Z"
+        "latencyMs": 445,
+        "checkedAt": "2026-11-27T18:14:46.291Z"
       }
     },
     {
@@ -86,9 +86,10 @@
       "effort": "2-3 人日（含签名逆向）",
       "addedAt": "2026-11-27",
       "health": {
-        "ok": false,
-        "latencyMs": 35511,
-        "checkedAt": "2026-11-27T18:07:36.996Z"
+        "ok": true,
+        "httpStatus": 200,
+        "latencyMs": 125,
+        "checkedAt": "2026-11-27T18:14:46.291Z"
       }
     },
     {
@@ -111,11 +112,13 @@
       "license": "公版古籍/民国文献",
       "rightsNote": "面向社会公众开放服务，匿名浏览。",
       "effort": "已接入（图片适配器）",
+      "geoNote": "2026-11-27 实测：该站从 GitHub Actions 海外 Runner 不可达（curl ETIMEDOUT 35s），从国内网络可达（200/1.5s）。属地域封锁；周度巡检请在境内网络运行，或接受海外 Runner 将其标记为 unreachable。",
       "addedAt": "2026-11-27",
       "health": {
-        "ok": false,
-        "latencyMs": 35500,
-        "checkedAt": "2026-11-27T18:07:36.996Z"
+        "ok": true,
+        "httpStatus": 200,
+        "latencyMs": 409,
+        "checkedAt": "2026-11-27T18:14:46.291Z"
       }
     },
     {
@@ -141,9 +144,10 @@
       "effort": "2-3 人日",
       "addedAt": "2026-11-27",
       "health": {
-        "ok": false,
-        "latencyMs": 35500,
-        "checkedAt": "2026-11-27T18:07:36.996Z"
+        "ok": true,
+        "httpStatus": 200,
+        "latencyMs": 199,
+        "checkedAt": "2026-11-27T18:14:46.291Z"
       }
     },
     {
@@ -171,8 +175,8 @@
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 1597,
-        "checkedAt": "2026-11-27T18:07:36.996Z"
+        "latencyMs": 268,
+        "checkedAt": "2026-11-27T18:14:46.291Z"
       }
     },
     {
@@ -197,8 +201,8 @@
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 1160,
-        "checkedAt": "2026-11-27T18:07:36.996Z"
+        "latencyMs": 170,
+        "checkedAt": "2026-11-27T18:14:46.291Z"
       }
     },
     {
@@ -227,8 +231,8 @@
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 1027,
-        "checkedAt": "2026-11-27T18:07:36.996Z"
+        "latencyMs": 169,
+        "checkedAt": "2026-11-27T18:14:46.291Z"
       }
     },
     {
@@ -253,8 +257,8 @@
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 1896,
-        "checkedAt": "2026-11-27T18:07:36.996Z"
+        "latencyMs": 155,
+        "checkedAt": "2026-11-27T18:14:46.291Z"
       }
     },
     {
@@ -278,9 +282,11 @@
       "effort": "2-3 人日（含账号注册流程处理）",
       "addedAt": "2026-11-28",
       "health": {
-        "ok": false,
-        "latencyMs": 2028,
-        "checkedAt": "2026-11-27T18:07:36.996Z"
+        "ok": true,
+        "httpStatus": 200,
+        "latencyMs": 318,
+        "checkedAt": "2026-11-27T18:14:46.291Z",
+        "note": "via curl fallback"
       }
     },
     {
@@ -305,8 +311,8 @@
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 1141,
-        "checkedAt": "2026-11-27T18:07:36.996Z"
+        "latencyMs": 369,
+        "checkedAt": "2026-11-27T18:14:46.291Z"
       }
     },
     {
@@ -331,8 +337,8 @@
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 1474,
-        "checkedAt": "2026-11-27T18:07:36.996Z"
+        "latencyMs": 211,
+        "checkedAt": "2026-11-27T18:14:46.291Z"
       }
     },
     {
@@ -357,8 +363,8 @@
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 3433,
-        "checkedAt": "2026-11-27T18:07:36.996Z"
+        "latencyMs": 2452,
+        "checkedAt": "2026-11-27T18:14:46.291Z"
       }
     }
   ]
