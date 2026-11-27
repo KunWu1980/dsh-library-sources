@@ -19,14 +19,21 @@ try { statusData = JSON.parse(await readFile(STATUS_FILE, 'utf8')); } catch { /*
 let history = {};
 try { history = JSON.parse(await readFile(HISTORY_FILE, 'utf8')); } catch { /* first run */ }
 
-/** Consecutive non-ok runs ending at the most recent result (0 if latest is ok). */
-function okStreak(entries) {
+/** Consecutive non-ok runs ending at the most recent result (0 if latest is ok).
+ *  Runs flagged geoUnknown (oversea-runner timeout noise) DO NOT break the streak:
+ *  a foreign vantage tells us nothing about a China-hosted source. */
+function okStreak(entries, latestOk) {
   if (!Array.isArray(entries) || entries.length === 0) return null;
   let streak = 0;
   for (let i = entries.length - 1; i >= 0; i--) {
-    if (entries[i].ok) break;
-    streak++;
+    const e = entries[i];
+    if (e.ok === true) break;
+    if (e.ok === false) streak++;
+    // e.ok === null (geoUnknown) → skip this run entirely
   }
+  // If the latest live probe itself failed from this vantage, it counts as a
+  // streak continuation; otherwise a null/unknown latest run isn't a failure.
+  if (latestOk === false && streak === 0) streak = 1;
   return streak;
 }
 
@@ -53,15 +60,16 @@ for (const file of files) {
     effort: s.effort,
     geoNote: s.geoNote,
     addedAt: s.addedAt,
-    health: live
+    health: live || statusData
       ? {
-          ok: live.ok,
-          httpStatus: live.httpStatus,
-          latencyMs: live.latencyMs,
-          checkedAt: statusData.generatedAt,
-          okStreak: okStreak(history[s.id]),
-          ...(live.error ? { error: live.error } : {}),
-          ...(live.note ? { note: live.note } : {}),
+          ok: live?.ok ?? null,
+          httpStatus: live?.httpStatus,
+          latencyMs: live?.latencyMs,
+          checkedAt: statusData?.generatedAt ?? null,
+          okStreak: live ? okStreak(history[s.id], live.ok) : null,
+          ...(live?.error ? { error: live.error } : {}),
+          ...(live?.note ? { note: live.note } : {}),
+          ...(statusData?.probe?.vantage ? { probedFrom: statusData.probe.vantage } : {}),
         }
       : { ok: null, checkedAt: null },
   });

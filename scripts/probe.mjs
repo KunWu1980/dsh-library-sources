@@ -98,9 +98,13 @@ function curlProbe(source, timeoutMs, started) {
 }
 
 const files = (await readdir(SOURCES_DIR)).filter((f) => f.endsWith('.json')).sort();
+// Where is this probe running from? GitHub Actions runs on oversea runners that
+// cannot reach most mainland-China hosts (they time out / get blocked). Local
+// runs have a China vantage. Consumers need this to interpret health signals.
+const RUNNER = process.env.GITHUB_ACTIONS ? `github-actions${process.env.GITHUB_RUN_ID ? `#${process.env.GITHUB_RUN_ID}` : ''}` : 'local';
 const status = {
   generatedAt: new Date().toISOString(),
-  probe: { timeoutMs: TIMEOUT, node: process.version },
+  probe: { timeoutMs: TIMEOUT, node: process.version, vantage: RUNNER },
   sources: {},
 };
 // Load previous probe history (per-source rolling window) for failure trending.
@@ -119,9 +123,13 @@ for (const file of files) {
     ...result,
   };
   status.sources[source.id] = entry;
-  // Trending history: append this run's ok flag, cap window.
+  // Trending history: record this run's reliability. On the oversea runner a
+  // timeout/block is geo noise, NOT a definite failure — store null (unknown)
+  // so foreign-run timeouts don't inflate the local okStreak trend.
+  const isTimeout = (result.httpStatus === null) || /timeout/i.test(result.error || '');
+  const histOk = result.ok ? true : (process.env.GITHUB_ACTIONS && isTimeout ? null : false);
   history[source.id] = history[source.id] || [];
-  history[source.id].push({ at: status.generatedAt, ok: Boolean(result.ok) });
+  history[source.id].push({ at: status.generatedAt, ok: histOk, ...(histOk === null ? { geoUnknown: true } : {}) });
   if (history[source.id].length > HISTORY_CAP) history[source.id].shift();
   if (result.ok) okCount++;
   console.log(`[${result.ok ? 'OK  ' : 'FAIL'}] ${source.id.padEnd(12)} ${String(result.httpStatus ?? '-').padEnd(4)} ${result.latencyMs ?? '-'}ms ${result.error || ''}`);

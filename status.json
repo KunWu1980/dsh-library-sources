@@ -1,8 +1,9 @@
 {
-  "generatedAt": "2026-11-27T21:10:17.239Z",
+  "generatedAt": "2026-11-27T21:18:00.130Z",
   "probe": {
-    "timeoutMs": 25000,
-    "node": "v20.20.2"
+    "timeoutMs": 15000,
+    "node": "v24.20.0",
+    "vantage": "local"
   },
   "sources": {
     "anhui": {
@@ -10,20 +11,22 @@
       "priority": 3,
       "sourceStatus": "candidate",
       "adapter": "none",
-      "ok": false,
-      "httpStatus": null,
-      "error": "curl: Command failed: curl -k -sS -o /dev/null -w %{http_code} --max-time 25 https://www.ycfw.ahlib.com/\ncurl: (6) Could not resolve host: www.ycfw.ahlib.com\n",
-      "latencyMs": 17094
+      "ok": true,
+      "httpStatus": 200,
+      "latencyMs": 365,
+      "bytes": 4805,
+      "contentType": "text/html;charset=UTF-8"
     },
     "baotu": {
       "name": "广东省立中山图书馆·报图览粤",
       "priority": 1,
       "sourceStatus": "active",
       "adapter": "builtin:bt",
-      "ok": false,
-      "httpStatus": null,
-      "error": "curl: Command failed: curl -k -sS -o /dev/null -w %{http_code} --max-time 25 http://183.63.187.59/\ncurl: (7) Failed to connect to 183.63.187.59 port 80 after 184 ms: ",
-      "latencyMs": 379
+      "ok": true,
+      "httpStatus": 200,
+      "latencyMs": 1993,
+      "bytes": 12755,
+      "contentType": "text/html; charset=utf-8"
     },
     "chongqing": {
       "name": "重庆·北碚古籍全文检索平台",
@@ -32,7 +35,7 @@
       "adapter": "none",
       "ok": true,
       "httpStatus": 200,
-      "latencyMs": 1468,
+      "latencyMs": 165,
       "bytes": 60131,
       "contentType": "text/html; charset=utf-8"
     },
@@ -43,7 +46,7 @@
       "adapter": "none",
       "ok": true,
       "httpStatus": 200,
-      "latencyMs": 1189,
+      "latencyMs": 376,
       "bytes": 172051,
       "contentType": "text/html"
     },
@@ -54,7 +57,7 @@
       "adapter": "none",
       "ok": true,
       "httpStatus": 200,
-      "latencyMs": 1083,
+      "latencyMs": 192,
       "bytes": 142729,
       "contentType": "text/html;charset=UTF-8"
     },
@@ -65,7 +68,7 @@
       "adapter": "builtin:gd",
       "ok": true,
       "httpStatus": 200,
-      "latencyMs": 1995,
+      "latencyMs": 404,
       "bytes": 6854,
       "contentType": "application/json; charset=utf-8"
     },
@@ -74,12 +77,11 @@
       "priority": 3,
       "sourceStatus": "candidate",
       "adapter": "none",
-      "ok": false,
-      "httpStatus": 401,
-      "latencyMs": 1021,
-      "bytes": 9,
-      "contentType": "text/html; charset=utf-8",
-      "error": "unexpected status 401 (expected 200)"
+      "ok": true,
+      "httpStatus": 200,
+      "latencyMs": 1979,
+      "bytes": 3685,
+      "contentType": "text/html; charset=UTF-8"
     },
     "guizhou": {
       "name": "贵州省图书馆",
@@ -88,7 +90,7 @@
       "adapter": "none",
       "ok": true,
       "httpStatus": 200,
-      "latencyMs": 2053,
+      "latencyMs": 673,
       "bytes": 92039,
       "contentType": "text/html;charset=UTF-8"
     },
@@ -99,31 +101,31 @@
       "adapter": "none",
       "ok": true,
       "httpStatus": 200,
-      "latencyMs": 1415,
-      "bytes": 2679,
-      "contentType": "text/html"
+      "latencyMs": 212,
+      "bytes": 2071,
+      "contentType": "text/html; charset=utf-8"
     },
     "hebei": {
       "name": "河北省图书馆",
       "priority": 3,
       "sourceStatus": "candidate",
       "adapter": "none",
-      "ok": false,
-      "httpStatus": 403,
-      "latencyMs": 1602,
-      "bytes": 14294,
-      "contentType": "text/html",
-      "error": "unexpected status 403 (expected 200)"
+      "ok": true,
+      "httpStatus": 200,
+      "latencyMs": 623,
+      "bytes": 40413,
+      "contentType": "text/html"
     },
     "heilongjiang": {
       "name": "黑龙江省图书馆",
       "priority": 3,
       "sourceStatus": "candidate",
       "adapter": "none",
-      "ok": false,
-      "httpStatus": null,
-      "error": "curl: spawnSync curl ETIMEDOUT",
-      "latencyMs": 35102
+      "ok": true,
+      "httpStatus": 200,
+      "latencyMs": 250,
+      "bytes": 51662,
+      "contentType": "text/html; charset=utf-8"
     },
     "henan": {
       "name": "河南省图书馆·公共数字资源",
@@ -132,7 +134,7 @@
       "adapter": "none",
       "ok": true,
       "httpStatus": 200,
-      "latencyMs": 1030,
+      "latencyMs": 355,
       "bytes": 98458,
       "contentType": "text/html;charset=UTF-8"
     },
@@ -143,7 +145,7 @@
       "adapter": "none",
       "ok": true,
       "httpStatus": 200,
-      "latencyMs": 1469,
+      "latencyMs": 258,
       "bytes": 3950,
       "contentType": "application/json"
     },
@@ -154,7 +156,7 @@
       "adapter": "builtin:hn",
       "ok": true,
       "httpStatus": 200,
-      "latencyMs": 971,
+      "latencyMs": 115,
       "bytes": 29,
       "contentType": "application/json;charset=utf-8"
     },
@@ -163,20 +165,22 @@
       "priority": 1,
       "sourceStatus": "active",
       "adapter": "builtin:js",
-      "ok": false,
-      "httpStatus": null,
-      "error": "curl: spawnSync curl ETIMEDOUT",
-      "latencyMs": 35055
+      "ok": true,
+      "httpStatus": 200,
+      "latencyMs": 99,
+      "bytes": 494,
+      "contentType": "application/json;charset=utf-8"
     },
     "jiangxi": {
       "name": "江西省图书馆·远程服务",
       "priority": 3,
       "sourceStatus": "candidate",
       "adapter": "none",
-      "ok": false,
-      "httpStatus": null,
-      "error": "curl: spawnSync curl ETIMEDOUT",
-      "latencyMs": 35504
+      "ok": true,
+      "httpStatus": 200,
+      "latencyMs": 149,
+      "bytes": 406,
+      "contentType": "text/html"
     },
     "jilin": {
       "name": "吉林省图书馆",
@@ -185,8 +189,8 @@
       "adapter": "none",
       "ok": false,
       "httpStatus": 400,
-      "latencyMs": 1303,
-      "bytes": 7645,
+      "latencyMs": 105,
+      "bytes": 7647,
       "contentType": "text/html",
       "error": "unexpected status 400 (expected 200)"
     },
@@ -195,30 +199,33 @@
       "priority": 3,
       "sourceStatus": "candidate",
       "adapter": "none",
-      "ok": false,
-      "httpStatus": null,
-      "error": "curl: spawnSync curl ETIMEDOUT",
-      "latencyMs": 35197
+      "ok": true,
+      "httpStatus": 200,
+      "latencyMs": 319,
+      "bytes": 104747,
+      "contentType": "text/html;charset=UTF-8"
     },
     "neimenggu": {
       "name": "内蒙古自治区图书馆",
       "priority": 3,
       "sourceStatus": "candidate",
       "adapter": "none",
-      "ok": false,
-      "httpStatus": null,
-      "error": "curl: spawnSync curl ETIMEDOUT",
-      "latencyMs": 35505
+      "ok": true,
+      "httpStatus": 200,
+      "latencyMs": 221,
+      "bytes": 6427,
+      "contentType": "text/html"
     },
     "ningxia": {
       "name": "宁夏回族自治区图书馆",
       "priority": 3,
       "sourceStatus": "candidate",
       "adapter": "none",
-      "ok": false,
-      "httpStatus": null,
-      "error": "curl: spawnSync curl ETIMEDOUT",
-      "latencyMs": 35503
+      "ok": true,
+      "httpStatus": 200,
+      "latencyMs": 149,
+      "bytes": 2684,
+      "contentType": "text/html;charset=UTF-8"
     },
     "nlc": {
       "name": "国家图书馆·民国地方文献",
@@ -227,7 +234,7 @@
       "adapter": "builtin:nlc",
       "ok": true,
       "httpStatus": 200,
-      "latencyMs": 1732,
+      "latencyMs": 243,
       "bytes": 1152,
       "contentType": "application/json"
     },
@@ -238,8 +245,8 @@
       "adapter": "builtin:qh",
       "ok": true,
       "httpStatus": 200,
-      "latencyMs": 903,
-      "bytes": 13676,
+      "latencyMs": 106,
+      "bytes": 13636,
       "contentType": "text/html; charset=utf-8"
     },
     "shaanxi": {
@@ -247,10 +254,11 @@
       "priority": 1,
       "sourceStatus": "active",
       "adapter": "builtin:sx",
-      "ok": false,
-      "httpStatus": null,
-      "error": "curl: spawnSync curl ETIMEDOUT",
-      "latencyMs": 35096
+      "ok": true,
+      "httpStatus": 200,
+      "latencyMs": 422,
+      "bytes": 3830,
+      "contentType": "application/json"
     },
     "shandong": {
       "name": "山东省图书馆",
@@ -259,8 +267,8 @@
       "adapter": "none",
       "ok": true,
       "httpStatus": 200,
-      "latencyMs": 2625,
-      "bytes": 16310,
+      "latencyMs": 198,
+      "bytes": 16313,
       "contentType": "text/html; charset=utf-8"
     },
     "shanghai": {
@@ -270,7 +278,7 @@
       "adapter": "none",
       "ok": true,
       "httpStatus": 200,
-      "latencyMs": 1418,
+      "latencyMs": 167,
       "bytes": 140310,
       "contentType": "text/html"
     },
@@ -280,21 +288,22 @@
       "sourceStatus": "candidate",
       "adapter": "none",
       "ok": false,
-      "httpStatus": 403,
-      "latencyMs": 2388,
-      "bytes": 289,
-      "contentType": "text/html; charset=utf-8",
-      "error": "unexpected status 403 (expected 200)"
+      "httpStatus": 502,
+      "latencyMs": 6129,
+      "bytes": 0,
+      "contentType": "application/octet-stream",
+      "error": "unexpected status 502 (expected 200)"
     },
     "sichuan": {
       "name": "四川省图书馆·珍贵古籍数据库",
       "priority": 1,
       "sourceStatus": "candidate",
       "adapter": "none",
-      "ok": false,
-      "httpStatus": null,
-      "error": "curl: spawnSync curl ETIMEDOUT",
-      "latencyMs": 35188
+      "ok": true,
+      "httpStatus": 200,
+      "latencyMs": 197,
+      "bytes": 3282,
+      "contentType": "text/html;charset=UTF-8"
     },
     "xizang": {
       "name": "西藏自治区图书馆",
@@ -303,7 +312,7 @@
       "adapter": "none",
       "ok": true,
       "httpStatus": 200,
-      "latencyMs": 618,
+      "latencyMs": 2227,
       "bytes": 577,
       "contentType": "text/html; charset=UTF-8"
     },
@@ -312,10 +321,12 @@
       "priority": 2,
       "sourceStatus": "candidate",
       "adapter": "none",
-      "ok": false,
-      "httpStatus": null,
-      "error": "curl: Command failed: curl -k -sS -o /dev/null -w %{http_code} --max-time 25 https://msq.ynlib.cn/\ncurl: (56) OpenSSL SSL_read: OpenSSL/3.5.5: error:0A000126:SSL rout",
-      "latencyMs": 2341
+      "ok": true,
+      "httpStatus": 200,
+      "latencyMs": 352,
+      "bytes": 0,
+      "contentType": "",
+      "note": "via curl fallback"
     },
     "zhejiang": {
       "name": "浙江图书馆",
@@ -324,8 +335,8 @@
       "adapter": "none",
       "ok": true,
       "httpStatus": 200,
-      "latencyMs": 2957,
-      "bytes": 416074,
+      "latencyMs": 1556,
+      "bytes": 416076,
       "contentType": "text/html;charset=utf-8"
     }
   }
