@@ -13,6 +13,8 @@ import { execFileSync } from 'node:child_process';
 const ROOT = dirname(fileURLToPath(import.meta.url)).replace(/[\\/]scripts$/, '');
 const SOURCES_DIR = join(ROOT, 'sources');
 const STATUS_FILE = join(ROOT, 'status.json');
+const HISTORY_FILE = join(ROOT, 'probe-history.json');
+const HISTORY_CAP = 10; // keep the last N weekly results per source
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36 dsh-library-sources-probe/1.0';
 
 const argv = process.argv.slice(2);
@@ -101,20 +103,34 @@ const status = {
   probe: { timeoutMs: TIMEOUT, node: process.version },
   sources: {},
 };
+// Load previous probe history (per-source rolling window) for failure trending.
+let history = {};
+try { history = JSON.parse(await readFile(HISTORY_FILE, 'utf8')); } catch { /* first run */ }
 let okCount = 0;
 for (const file of files) {
   const source = JSON.parse(await readFile(join(SOURCES_DIR, file), 'utf8'));
   if (ONLY && source.id !== ONLY) continue;
   const result = await probeOne(source);
-  status.sources[source.id] = {
+  const entry = {
     name: source.name,
     priority: source.priority,
     sourceStatus: source.status,
     adapter: source.adapter,
     ...result,
   };
+  status.sources[source.id] = entry;
+  // Trending history: append this run's ok flag, cap window.
+  history[source.id] = history[source.id] || [];
+  history[source.id].push({ at: status.generatedAt, ok: Boolean(result.ok) });
+  if (history[source.id].length > HISTORY_CAP) history[source.id].shift();
   if (result.ok) okCount++;
   console.log(`[${result.ok ? 'OK  ' : 'FAIL'}] ${source.id.padEnd(12)} ${String(result.httpStatus ?? '-').padEnd(4)} ${result.latencyMs ?? '-'}ms ${result.error || ''}`);
 }
 await writeFile(STATUS_FILE, JSON.stringify(status, null, 2) + '\n', 'utf8');
+if (!ONLY) {
+  await writeFile(HISTORY_FILE, JSON.stringify(history, null, 2) + '\n', 'utf8');
+} else {
+  // Still persist history for the probed subset (merge with existing file).
+  await writeFile(HISTORY_FILE, JSON.stringify(history, null, 2) + '\n', 'utf8');
+}
 console.log(`\nProbed ${Object.keys(status.sources).length} sources: ${okCount} ok. Wrote status.json`);

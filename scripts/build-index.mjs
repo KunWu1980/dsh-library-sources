@@ -10,11 +10,25 @@ import { fileURLToPath } from 'node:url';
 const ROOT = dirname(fileURLToPath(import.meta.url)).replace(/[\\/]scripts$/, '');
 const SOURCES_DIR = join(ROOT, 'sources');
 const STATUS_FILE = join(ROOT, 'status.json');
+const HISTORY_FILE = join(ROOT, 'probe-history.json');
 const DIST_DIR = join(ROOT, 'dist');
 const INDEX_FILE = join(DIST_DIR, 'sources.json');
 
 let statusData = null;
 try { statusData = JSON.parse(await readFile(STATUS_FILE, 'utf8')); } catch { /* first run */ }
+let history = {};
+try { history = JSON.parse(await readFile(HISTORY_FILE, 'utf8')); } catch { /* first run */ }
+
+/** Consecutive non-ok runs ending at the most recent result (0 if latest is ok). */
+function okStreak(entries) {
+  if (!Array.isArray(entries) || entries.length === 0) return null;
+  let streak = 0;
+  for (let i = entries.length - 1; i >= 0; i--) {
+    if (entries[i].ok) break;
+    streak++;
+  }
+  return streak;
+}
 
 const files = (await readdir(SOURCES_DIR)).filter((f) => f.endsWith('.json')).sort();
 const sources = [];
@@ -40,7 +54,15 @@ for (const file of files) {
     geoNote: s.geoNote,
     addedAt: s.addedAt,
     health: live
-      ? { ok: live.ok, httpStatus: live.httpStatus, latencyMs: live.latencyMs, checkedAt: statusData.generatedAt, ...(live.error ? { error: live.error } : {}), ...(live.note ? { note: live.note } : {}) }
+      ? {
+          ok: live.ok,
+          httpStatus: live.httpStatus,
+          latencyMs: live.latencyMs,
+          checkedAt: statusData.generatedAt,
+          okStreak: okStreak(history[s.id]),
+          ...(live.error ? { error: live.error } : {}),
+          ...(live.note ? { note: live.note } : {}),
+        }
       : { ok: null, checkedAt: null },
   });
 }
