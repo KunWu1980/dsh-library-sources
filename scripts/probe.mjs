@@ -123,11 +123,14 @@ for (const file of files) {
     ...result,
   };
   status.sources[source.id] = entry;
-  // Trending history: record this run's reliability. On the oversea runner a
-  // timeout/block is geo noise, NOT a definite failure — store null (unknown)
-  // so foreign-run timeouts don't inflate the local okStreak trend.
-  const isTimeout = (result.httpStatus === null) || /timeout/i.test(result.error || '');
-  const histOk = result.ok ? true : (process.env.GITHUB_ACTIONS && isTimeout ? null : false);
+  // Trending history: record this run's reliability. The GitHub Actions runner
+  // sits overseas and cannot reach most mainland-China hosts — timeouts, WAF
+  // blocks (401/403), DNS failures and SSL errors are all geo noise there and
+  // carry NO information about whether the source is actually down. So from the
+  // runner, only `ok` is recorded; everything else is null (geoUnknown). Local
+  // (China) runs are authoritative: record ok/false as-is. okStreak therefore
+  // accumulates only from local evidence and ignores runner noise.
+  const histOk = result.ok ? true : (process.env.GITHUB_ACTIONS === 'true' ? null : false);
   history[source.id] = history[source.id] || [];
   history[source.id].push({ at: status.generatedAt, ok: histOk, ...(histOk === null ? { geoUnknown: true } : {}) });
   if (history[source.id].length > HISTORY_CAP) history[source.id].shift();

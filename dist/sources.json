@@ -2,8 +2,8 @@
   "schema": 1,
   "name": "dsh-library-sources",
   "description": "国内图书馆开放/免版权书籍源索引，供 DSH 书架插件在线图书馆同步使用",
-  "updatedAt": "2026-11-27T21:25:45.433Z",
-  "fetchedAt": "2026-11-27T21:20:08.814Z",
+  "updatedAt": "2026-11-27T21:28:41.854Z",
+  "fetchedAt": "2026-11-27T21:28:22.735Z",
   "count": 30,
   "activeCount": 7,
   "sources": [
@@ -31,10 +31,10 @@
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 1849,
-        "checkedAt": "2026-11-27T21:20:08.814Z",
+        "latencyMs": 242,
+        "checkedAt": "2026-11-27T21:28:22.735Z",
         "okStreak": 0,
-        "probedFrom": "github-actions#46069593947"
+        "probedFrom": "local"
       }
     },
     {
@@ -59,13 +59,12 @@
       "effort": "已接入（图片适配器，2026-11-28）",
       "addedAt": "2026-11-28",
       "health": {
-        "ok": false,
-        "httpStatus": null,
-        "latencyMs": 452,
-        "checkedAt": "2026-11-27T21:20:08.814Z",
-        "okStreak": 1,
-        "error": "curl: Command failed: curl -k -sS -o /dev/null -w %{http_code} --max-time 25 http://183.63.187.59/\ncurl: (7) Failed to connect to 183.63.187.59 port 80 after 221 ms: ",
-        "probedFrom": "github-actions#46069593947"
+        "ok": true,
+        "httpStatus": 200,
+        "latencyMs": 2205,
+        "checkedAt": "2026-11-27T21:28:22.735Z",
+        "okStreak": 0,
+        "probedFrom": "local"
       }
     },
     {
@@ -92,10 +91,10 @@
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 2332,
-        "checkedAt": "2026-11-27T21:20:08.814Z",
+        "latencyMs": 342,
+        "checkedAt": "2026-11-27T21:28:22.735Z",
         "okStreak": 0,
-        "probedFrom": "github-actions#46069593947"
+        "probedFrom": "local"
       }
     },
     {
@@ -120,13 +119,12 @@
       "effort": "已接入（图片适配器）",
       "addedAt": "2026-11-27",
       "health": {
-        "ok": false,
-        "httpStatus": null,
-        "latencyMs": 35499,
-        "checkedAt": "2026-11-27T21:20:08.814Z",
-        "okStreak": 1,
-        "error": "curl: spawnSync curl ETIMEDOUT",
-        "probedFrom": "github-actions#46069593947"
+        "ok": true,
+        "httpStatus": 200,
+        "latencyMs": 114,
+        "checkedAt": "2026-11-27T21:28:22.735Z",
+        "okStreak": 0,
+        "probedFrom": "local"
       }
     },
     {
@@ -153,10 +151,10 @@
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 1112,
-        "checkedAt": "2026-11-27T21:20:08.814Z",
+        "latencyMs": 89,
+        "checkedAt": "2026-11-27T21:28:22.735Z",
         "okStreak": 0,
-        "probedFrom": "github-actions#46069593947"
+        "probedFrom": "local"
       }
     },
     {
@@ -182,13 +180,12 @@
       "geoNote": "2026-11-27 实测：该站从 GitHub Actions 海外 Runner 不可达（curl ETIMEDOUT 35s），从国内网络可达（200/1.5s）。属地域封锁；周度巡检请在境内网络运行，或接受海外 Runner 将其标记为 unreachable。",
       "addedAt": "2026-11-27",
       "health": {
-        "ok": false,
-        "httpStatus": null,
-        "latencyMs": 35044,
-        "checkedAt": "2026-11-27T21:20:08.814Z",
-        "okStreak": 1,
-        "error": "curl: spawnSync curl ETIMEDOUT",
-        "probedFrom": "github-actions#46069593947"
+        "ok": true,
+        "httpStatus": 200,
+        "latencyMs": 421,
+        "checkedAt": "2026-11-27T21:28:22.735Z",
+        "okStreak": 0,
+        "probedFrom": "local"
       }
     },
     {
@@ -214,13 +211,12 @@
       "effort": "2-3 人日",
       "addedAt": "2026-11-27",
       "health": {
-        "ok": false,
-        "httpStatus": null,
-        "latencyMs": 35073,
-        "checkedAt": "2026-11-27T21:20:08.814Z",
-        "okStreak": 1,
-        "error": "curl: spawnSync curl ETIMEDOUT",
-        "probedFrom": "github-actions#46069593947"
+        "ok": true,
+        "httpStatus": 200,
+        "latencyMs": 194,
+        "checkedAt": "2026-11-27T21:28:22.735Z",
+        "okStreak": 0,
+        "probedFrom": "local"
       }
     },
     {
@@ -248,10 +244,10 @@
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 1663,
-        "checkedAt": "2026-11-27T21:20:08.814Z",
+        "latencyMs": 182,
+        "checkedAt": "2026-11-27T21:28:22.735Z",
         "okStreak": 0,
-        "probedFrom": "github-actions#46069593947"
+        "probedFrom": "local"
       }
     },
     {
@@ -276,10 +272,10 @@
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 1346,
-        "checkedAt": "2026-11-27T21:20:08.814Z",
+        "latencyMs": 165,
+        "checkedAt": "2026-11-27T21:28:22.735Z",
         "okStreak": 0,
-        "probedFrom": "github-actions#46069593947"
+        "probedFrom": "local"
       }
     },
     {
@@ -308,10 +304,10 @@
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 1164,
-        "checkedAt": "2026-11-27T21:20:08.814Z",
+        "latencyMs": 130,
+        "checkedAt": "2026-11-27T21:28:22.735Z",
         "okStreak": 0,
-        "probedFrom": "github-actions#46069593947"
+        "probedFrom": "local"
       }
     },
     {
@@ -336,10 +332,10 @@
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 1599,
-        "checkedAt": "2026-11-27T21:20:08.814Z",
+        "latencyMs": 139,
+        "checkedAt": "2026-11-27T21:28:22.735Z",
         "okStreak": 0,
-        "probedFrom": "github-actions#46069593947"
+        "probedFrom": "local"
       }
     },
     {
@@ -363,13 +359,13 @@
       "effort": "不适用（无匿名入口，已确认需账号）",
       "addedAt": "2026-11-28",
       "health": {
-        "ok": false,
-        "httpStatus": null,
-        "latencyMs": 3057,
-        "checkedAt": "2026-11-27T21:20:08.814Z",
-        "okStreak": 1,
-        "error": "curl: Command failed: curl -k -sS -o /dev/null -w %{http_code} --max-time 25 https://msq.ynlib.cn/\ncurl: (56) OpenSSL SSL_read: OpenSSL/3.5.5: error:0A000126:SSL rout",
-        "probedFrom": "github-actions#46069593947"
+        "ok": true,
+        "httpStatus": 200,
+        "latencyMs": 348,
+        "checkedAt": "2026-11-27T21:28:22.735Z",
+        "okStreak": 0,
+        "note": "via curl fallback",
+        "probedFrom": "local"
       }
     },
     {
@@ -392,13 +388,12 @@
       "effort": "0.5-1 人日（视资源形态）",
       "addedAt": "2026-11-28",
       "health": {
-        "ok": false,
-        "httpStatus": null,
-        "latencyMs": 17199,
-        "checkedAt": "2026-11-27T21:20:08.814Z",
-        "okStreak": 1,
-        "error": "curl: Command failed: curl -k -sS -o /dev/null -w %{http_code} --max-time 25 https://www.ycfw.ahlib.com/\ncurl: (6) Could not resolve host: www.ycfw.ahlib.com\n",
-        "probedFrom": "github-actions#46069593947"
+        "ok": true,
+        "httpStatus": 200,
+        "latencyMs": 288,
+        "checkedAt": "2026-11-27T21:28:22.735Z",
+        "okStreak": 0,
+        "probedFrom": "local"
       }
     },
     {
@@ -423,10 +418,10 @@
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 1371,
-        "checkedAt": "2026-11-27T21:20:08.814Z",
+        "latencyMs": 163,
+        "checkedAt": "2026-11-27T21:28:22.735Z",
         "okStreak": 0,
-        "probedFrom": "github-actions#46069593947"
+        "probedFrom": "local"
       }
     },
     {
@@ -449,13 +444,12 @@
       "effort": "0.5-1 人日（视资源形态）",
       "addedAt": "2026-11-28",
       "health": {
-        "ok": false,
-        "httpStatus": 401,
-        "latencyMs": 813,
-        "checkedAt": "2026-11-27T21:20:08.814Z",
-        "okStreak": 1,
-        "error": "unexpected status 401 (expected 200)",
-        "probedFrom": "github-actions#46069593947"
+        "ok": true,
+        "httpStatus": 200,
+        "latencyMs": 583,
+        "checkedAt": "2026-11-27T21:28:22.735Z",
+        "okStreak": 0,
+        "probedFrom": "local"
       }
     },
     {
@@ -480,10 +474,10 @@
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 3513,
-        "checkedAt": "2026-11-27T21:20:08.814Z",
+        "latencyMs": 546,
+        "checkedAt": "2026-11-27T21:28:22.735Z",
         "okStreak": 0,
-        "probedFrom": "github-actions#46069593947"
+        "probedFrom": "local"
       }
     },
     {
@@ -508,10 +502,10 @@
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 1972,
-        "checkedAt": "2026-11-27T21:20:08.814Z",
+        "latencyMs": 193,
+        "checkedAt": "2026-11-27T21:28:22.735Z",
         "okStreak": 0,
-        "probedFrom": "github-actions#46069593947"
+        "probedFrom": "local"
       }
     },
     {
@@ -534,13 +528,12 @@
       "effort": "0.5-1 人日（视资源形态）",
       "addedAt": "2026-11-28",
       "health": {
-        "ok": false,
-        "httpStatus": 403,
-        "latencyMs": 1682,
-        "checkedAt": "2026-11-27T21:20:08.814Z",
-        "okStreak": 1,
-        "error": "unexpected status 403 (expected 200)",
-        "probedFrom": "github-actions#46069593947"
+        "ok": true,
+        "httpStatus": 200,
+        "latencyMs": 557,
+        "checkedAt": "2026-11-27T21:28:22.735Z",
+        "okStreak": 0,
+        "probedFrom": "local"
       }
     },
     {
@@ -563,13 +556,12 @@
       "effort": "0.5-1 人日（视资源形态）",
       "addedAt": "2026-11-28",
       "health": {
-        "ok": false,
-        "httpStatus": null,
-        "latencyMs": 35502,
-        "checkedAt": "2026-11-27T21:20:08.814Z",
-        "okStreak": 1,
-        "error": "curl: spawnSync curl ETIMEDOUT",
-        "probedFrom": "github-actions#46069593947"
+        "ok": true,
+        "httpStatus": 200,
+        "latencyMs": 356,
+        "checkedAt": "2026-11-27T21:28:22.735Z",
+        "okStreak": 0,
+        "probedFrom": "local"
       }
     },
     {
@@ -594,10 +586,10 @@
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 1423,
-        "checkedAt": "2026-11-27T21:20:08.814Z",
+        "latencyMs": 399,
+        "checkedAt": "2026-11-27T21:28:22.735Z",
         "okStreak": 0,
-        "probedFrom": "github-actions#46069593947"
+        "probedFrom": "local"
       }
     },
     {
@@ -622,10 +614,10 @@
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 2006,
-        "checkedAt": "2026-11-27T21:20:08.814Z",
+        "latencyMs": 140,
+        "checkedAt": "2026-11-27T21:28:22.735Z",
         "okStreak": 0,
-        "probedFrom": "github-actions#46069593947"
+        "probedFrom": "local"
       }
     },
     {
@@ -648,13 +640,12 @@
       "effort": "0.5-1 人日（视资源形态）",
       "addedAt": "2026-11-28",
       "health": {
-        "ok": false,
-        "httpStatus": null,
-        "latencyMs": 35505,
-        "checkedAt": "2026-11-27T21:20:08.814Z",
-        "okStreak": 1,
-        "error": "curl: spawnSync curl ETIMEDOUT",
-        "probedFrom": "github-actions#46069593947"
+        "ok": true,
+        "httpStatus": 200,
+        "latencyMs": 160,
+        "checkedAt": "2026-11-27T21:28:22.735Z",
+        "okStreak": 0,
+        "probedFrom": "local"
       }
     },
     {
@@ -679,11 +670,11 @@
       "health": {
         "ok": false,
         "httpStatus": 400,
-        "latencyMs": 1854,
-        "checkedAt": "2026-11-27T21:20:08.814Z",
-        "okStreak": 4,
+        "latencyMs": 75,
+        "checkedAt": "2026-11-27T21:28:22.735Z",
+        "okStreak": 5,
         "error": "unexpected status 400 (expected 200)",
-        "probedFrom": "github-actions#46069593947"
+        "probedFrom": "local"
       }
     },
     {
@@ -706,13 +697,12 @@
       "effort": "0.5-1 人日（视资源形态）",
       "addedAt": "2026-11-28",
       "health": {
-        "ok": false,
-        "httpStatus": null,
-        "latencyMs": 35149,
-        "checkedAt": "2026-11-27T21:20:08.814Z",
-        "okStreak": 1,
-        "error": "curl: spawnSync curl ETIMEDOUT",
-        "probedFrom": "github-actions#46069593947"
+        "ok": true,
+        "httpStatus": 200,
+        "latencyMs": 486,
+        "checkedAt": "2026-11-27T21:28:22.735Z",
+        "okStreak": 0,
+        "probedFrom": "local"
       }
     },
     {
@@ -735,13 +725,12 @@
       "effort": "0.5-1 人日（视资源形态）",
       "addedAt": "2026-11-28",
       "health": {
-        "ok": false,
-        "httpStatus": null,
-        "latencyMs": 35503,
-        "checkedAt": "2026-11-27T21:20:08.814Z",
-        "okStreak": 1,
-        "error": "curl: spawnSync curl ETIMEDOUT",
-        "probedFrom": "github-actions#46069593947"
+        "ok": true,
+        "httpStatus": 200,
+        "latencyMs": 213,
+        "checkedAt": "2026-11-27T21:28:22.735Z",
+        "okStreak": 0,
+        "probedFrom": "local"
       }
     },
     {
@@ -764,13 +753,12 @@
       "effort": "0.5-1 人日（视资源形态）",
       "addedAt": "2026-11-28",
       "health": {
-        "ok": false,
-        "httpStatus": null,
-        "latencyMs": 35503,
-        "checkedAt": "2026-11-27T21:20:08.814Z",
-        "okStreak": 1,
-        "error": "curl: spawnSync curl ETIMEDOUT",
-        "probedFrom": "github-actions#46069593947"
+        "ok": true,
+        "httpStatus": 200,
+        "latencyMs": 118,
+        "checkedAt": "2026-11-27T21:28:22.735Z",
+        "okStreak": 0,
+        "probedFrom": "local"
       }
     },
     {
@@ -795,10 +783,10 @@
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 1997,
-        "checkedAt": "2026-11-27T21:20:08.814Z",
+        "latencyMs": 202,
+        "checkedAt": "2026-11-27T21:28:22.735Z",
         "okStreak": 0,
-        "probedFrom": "github-actions#46069593947"
+        "probedFrom": "local"
       }
     },
     {
@@ -822,12 +810,12 @@
       "addedAt": "2026-11-28",
       "health": {
         "ok": false,
-        "httpStatus": 403,
-        "latencyMs": 1426,
-        "checkedAt": "2026-11-27T21:20:08.814Z",
-        "okStreak": 4,
-        "error": "unexpected status 403 (expected 200)",
-        "probedFrom": "github-actions#46069593947"
+        "httpStatus": 502,
+        "latencyMs": 6135,
+        "checkedAt": "2026-11-27T21:28:22.735Z",
+        "okStreak": 5,
+        "error": "unexpected status 502 (expected 200)",
+        "probedFrom": "local"
       }
     },
     {
@@ -852,10 +840,10 @@
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 792,
-        "checkedAt": "2026-11-27T21:20:08.814Z",
+        "latencyMs": 2123,
+        "checkedAt": "2026-11-27T21:28:22.735Z",
         "okStreak": 0,
-        "probedFrom": "github-actions#46069593947"
+        "probedFrom": "local"
       }
     },
     {
@@ -880,10 +868,10 @@
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 3124,
-        "checkedAt": "2026-11-27T21:20:08.814Z",
+        "latencyMs": 1622,
+        "checkedAt": "2026-11-27T21:28:22.735Z",
         "okStreak": 0,
-        "probedFrom": "github-actions#46069593947"
+        "probedFrom": "local"
       }
     }
   ]

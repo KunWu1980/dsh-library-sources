@@ -19,11 +19,13 @@ try { statusData = JSON.parse(await readFile(STATUS_FILE, 'utf8')); } catch { /*
 let history = {};
 try { history = JSON.parse(await readFile(HISTORY_FILE, 'utf8')); } catch { /* first run */ }
 
-/** Consecutive non-ok runs ending at the most recent result (0 if latest is ok).
- *  Runs flagged geoUnknown (oversea-runner timeout noise) DO NOT break the streak:
- *  a foreign vantage tells us nothing about a China-hosted source. */
+/** Consecutive non-ok runs in the rolling history, ending at the most recent
+ *  result (0 if the latest record is ok). Runs flagged geoUnknown (oversea-runner
+ *  noise) are skipped: a foreign vantage tells us nothing about a China-hosted
+ *  source. `latestOk` lets a China-vantage run that just failed extend the streak. */
 function okStreak(entries, latestOk) {
-  if (!Array.isArray(entries) || entries.length === 0) return null;
+  if (!Array.isArray(entries)) return null;
+  if (entries.length === 0) return latestOk === false ? 1 : 0;
   let streak = 0;
   for (let i = entries.length - 1; i >= 0; i--) {
     const e = entries[i];
@@ -31,13 +33,16 @@ function okStreak(entries, latestOk) {
     if (e.ok === false) streak++;
     // e.ok === null (geoUnknown) → skip this run entirely
   }
-  // If the latest live probe itself failed from this vantage, it counts as a
-  // streak continuation; otherwise a null/unknown latest run isn't a failure.
-  if (latestOk === false && streak === 0) streak = 1;
+  if (latestOk === false) streak = Math.max(streak, 1);
+  else if (latestOk === true) streak = 0;
+  else if (latestOk === null && streak === 0) streak = 0; // runner run: no local evidence
   return streak;
 }
 
 const files = (await readdir(SOURCES_DIR)).filter((f) => f.endsWith('.json')).sort();
+// China-vantage runs are authoritative for streaks; the overseas runner can't
+// reach most hosts, so its live failures are geo noise and must not force a streak.
+const RUNNER_RUN = statusData?.probe?.vantage?.startsWith('github-actions') === true;
 const sources = [];
 for (const file of files) {
   const s = JSON.parse(await readFile(join(SOURCES_DIR, file), 'utf8'));
@@ -66,7 +71,7 @@ for (const file of files) {
           httpStatus: live?.httpStatus,
           latencyMs: live?.latencyMs,
           checkedAt: statusData?.generatedAt ?? null,
-          okStreak: live ? okStreak(history[s.id], live.ok) : null,
+          okStreak: okStreak(history[s.id], RUNNER_RUN ? null : live?.ok),
           ...(live?.error ? { error: live.error } : {}),
           ...(live?.note ? { note: live.note } : {}),
           ...(statusData?.probe?.vantage ? { probedFrom: statusData.probe.vantage } : {}),
