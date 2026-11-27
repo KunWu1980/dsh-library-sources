@@ -2,8 +2,8 @@
   "schema": 1,
   "name": "dsh-library-sources",
   "description": "国内图书馆开放/免版权书籍源索引，供 DSH 书架插件在线图书馆同步使用",
-  "updatedAt": "2026-11-27T20:41:33.100Z",
-  "fetchedAt": "2026-11-27T20:40:04.866Z",
+  "updatedAt": "2026-11-27T20:57:54.090Z",
+  "fetchedAt": "2026-11-27T20:52:24.188Z",
   "count": 30,
   "activeCount": 7,
   "sources": [
@@ -31,8 +31,8 @@
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 279,
-        "checkedAt": "2026-11-27T20:40:04.866Z"
+        "latencyMs": 2305,
+        "checkedAt": "2026-11-27T20:52:24.188Z"
       }
     },
     {
@@ -57,10 +57,11 @@
       "effort": "已接入（图片适配器，2026-11-28）",
       "addedAt": "2026-11-28",
       "health": {
-        "ok": true,
-        "httpStatus": 200,
-        "latencyMs": 2342,
-        "checkedAt": "2026-11-27T20:40:04.866Z"
+        "ok": false,
+        "httpStatus": null,
+        "latencyMs": 385,
+        "checkedAt": "2026-11-27T20:52:24.188Z",
+        "error": "curl: Command failed: curl -k -sS -o /dev/null -w %{http_code} --max-time 25 http://183.63.187.59/\ncurl: (7) Failed to connect to 183.63.187.59 port 80 after 187 ms: "
       }
     },
     {
@@ -87,8 +88,8 @@
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 437,
-        "checkedAt": "2026-11-27T20:40:04.866Z"
+        "latencyMs": 2223,
+        "checkedAt": "2026-11-27T20:52:24.188Z"
       }
     },
     {
@@ -113,10 +114,11 @@
       "effort": "已接入（图片适配器）",
       "addedAt": "2026-11-27",
       "health": {
-        "ok": true,
-        "httpStatus": 200,
-        "latencyMs": 88,
-        "checkedAt": "2026-11-27T20:40:04.866Z"
+        "ok": false,
+        "httpStatus": null,
+        "latencyMs": 35153,
+        "checkedAt": "2026-11-27T20:52:24.188Z",
+        "error": "curl: spawnSync curl ETIMEDOUT"
       }
     },
     {
@@ -143,8 +145,8 @@
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 85,
-        "checkedAt": "2026-11-27T20:40:04.866Z"
+        "latencyMs": 831,
+        "checkedAt": "2026-11-27T20:52:24.188Z"
       }
     },
     {
@@ -170,11 +172,11 @@
       "geoNote": "2026-11-27 实测：该站从 GitHub Actions 海外 Runner 不可达（curl ETIMEDOUT 35s），从国内网络可达（200/1.5s）。属地域封锁；周度巡检请在境内网络运行，或接受海外 Runner 将其标记为 unreachable。",
       "addedAt": "2026-11-27",
       "health": {
-        "ok": true,
-        "httpStatus": 200,
-        "latencyMs": 11055,
-        "checkedAt": "2026-11-27T20:40:04.866Z",
-        "note": "via curl fallback"
+        "ok": false,
+        "httpStatus": null,
+        "latencyMs": 35498,
+        "checkedAt": "2026-11-27T20:52:24.188Z",
+        "error": "curl: spawnSync curl ETIMEDOUT"
       }
     },
     {
@@ -200,10 +202,11 @@
       "effort": "2-3 人日",
       "addedAt": "2026-11-27",
       "health": {
-        "ok": true,
-        "httpStatus": 200,
-        "latencyMs": 157,
-        "checkedAt": "2026-11-27T20:40:04.866Z"
+        "ok": false,
+        "httpStatus": null,
+        "latencyMs": 35051,
+        "checkedAt": "2026-11-27T20:52:24.188Z",
+        "error": "curl: spawnSync curl ETIMEDOUT"
       }
     },
     {
@@ -231,8 +234,8 @@
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 175,
-        "checkedAt": "2026-11-27T20:40:04.866Z"
+        "latencyMs": 1329,
+        "checkedAt": "2026-11-27T20:52:24.188Z"
       }
     },
     {
@@ -257,8 +260,8 @@
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 182,
-        "checkedAt": "2026-11-27T20:40:04.866Z"
+        "latencyMs": 1163,
+        "checkedAt": "2026-11-27T20:52:24.188Z"
       }
     },
     {
@@ -287,8 +290,8 @@
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 82,
-        "checkedAt": "2026-11-27T20:40:04.866Z"
+        "latencyMs": 1054,
+        "checkedAt": "2026-11-27T20:52:24.188Z"
       }
     },
     {
@@ -313,8 +316,8 @@
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 219,
-        "checkedAt": "2026-11-27T20:40:04.866Z"
+        "latencyMs": 1811,
+        "checkedAt": "2026-11-27T20:52:24.188Z"
       }
     },
     {
@@ -338,11 +341,11 @@
       "effort": "不适用（无匿名入口，已确认需账号）",
       "addedAt": "2026-11-28",
       "health": {
-        "ok": true,
-        "httpStatus": 200,
-        "latencyMs": 279,
-        "checkedAt": "2026-11-27T20:40:04.866Z",
-        "note": "via curl fallback"
+        "ok": false,
+        "httpStatus": null,
+        "latencyMs": 2618,
+        "checkedAt": "2026-11-27T20:52:24.188Z",
+        "error": "curl: Command failed: curl -k -sS -o /dev/null -w %{http_code} --max-time 25 https://msq.ynlib.cn/\ncurl: (56) OpenSSL SSL_read: OpenSSL/3.5.5: error:0A000126:SSL rout"
       }
     },
     {
@@ -367,9 +370,9 @@
       "health": {
         "ok": false,
         "httpStatus": null,
-        "latencyMs": 30791,
-        "checkedAt": "2026-11-27T20:40:04.866Z",
-        "error": "curl: spawnSync curl ETIMEDOUT"
+        "latencyMs": 17351,
+        "checkedAt": "2026-11-27T20:52:24.188Z",
+        "error": "curl: Command failed: curl -k -sS -o /dev/null -w %{http_code} --max-time 25 https://www.ahlib.com/\ncurl: (6) Could not resolve host: www.ahlib.com\n"
       }
     },
     {
@@ -394,8 +397,8 @@
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 179,
-        "checkedAt": "2026-11-27T20:40:04.866Z"
+        "latencyMs": 1093,
+        "checkedAt": "2026-11-27T20:52:24.188Z"
       }
     },
     {
@@ -418,11 +421,11 @@
       "effort": "0.5-1 人日（视资源形态）",
       "addedAt": "2026-11-28",
       "health": {
-        "ok": true,
-        "httpStatus": 200,
-        "latencyMs": 749,
-        "checkedAt": "2026-11-27T20:40:04.866Z",
-        "note": "via curl fallback"
+        "ok": false,
+        "httpStatus": null,
+        "latencyMs": 1077,
+        "checkedAt": "2026-11-27T20:52:24.188Z",
+        "error": "curl: Command failed: curl -k -sS -o /dev/null -w %{http_code} --max-time 25 https://www.gxlib.org.cn/\ncurl: (35) TLS connect error: error:0A000152:SSL routines::unsa"
       }
     },
     {
@@ -447,8 +450,8 @@
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 586,
-        "checkedAt": "2026-11-27T20:40:04.866Z"
+        "latencyMs": 2408,
+        "checkedAt": "2026-11-27T20:52:24.188Z"
       }
     },
     {
@@ -473,8 +476,8 @@
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 186,
-        "checkedAt": "2026-11-27T20:40:04.866Z"
+        "latencyMs": 1508,
+        "checkedAt": "2026-11-27T20:52:24.188Z"
       }
     },
     {
@@ -497,10 +500,11 @@
       "effort": "0.5-1 人日（视资源形态）",
       "addedAt": "2026-11-28",
       "health": {
-        "ok": true,
-        "httpStatus": 200,
-        "latencyMs": 456,
-        "checkedAt": "2026-11-27T20:40:04.866Z"
+        "ok": false,
+        "httpStatus": 403,
+        "latencyMs": 1654,
+        "checkedAt": "2026-11-27T20:52:24.188Z",
+        "error": "unexpected status 403 (expected 200)"
       }
     },
     {
@@ -523,10 +527,11 @@
       "effort": "0.5-1 人日（视资源形态）",
       "addedAt": "2026-11-28",
       "health": {
-        "ok": true,
-        "httpStatus": 200,
-        "latencyMs": 227,
-        "checkedAt": "2026-11-27T20:40:04.866Z"
+        "ok": false,
+        "httpStatus": null,
+        "latencyMs": 35496,
+        "checkedAt": "2026-11-27T20:52:24.188Z",
+        "error": "curl: spawnSync curl ETIMEDOUT"
       }
     },
     {
@@ -551,8 +556,8 @@
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 345,
-        "checkedAt": "2026-11-27T20:40:04.866Z"
+        "latencyMs": 1332,
+        "checkedAt": "2026-11-27T20:52:24.188Z"
       }
     },
     {
@@ -577,8 +582,8 @@
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 130,
-        "checkedAt": "2026-11-27T20:40:04.866Z"
+        "latencyMs": 1787,
+        "checkedAt": "2026-11-27T20:52:24.188Z"
       }
     },
     {
@@ -603,9 +608,9 @@
       "health": {
         "ok": false,
         "httpStatus": null,
-        "latencyMs": 96,
-        "checkedAt": "2026-11-27T20:40:04.866Z",
-        "error": "curl: Command failed: curl -k -sS -o NUL -w %{http_code} --max-time 20 http://www.jxlib.gov.cn/\ncurl: (6) Could not resolve host: www.jxlib.gov.cn\r\n"
+        "latencyMs": 294,
+        "checkedAt": "2026-11-27T20:52:24.188Z",
+        "error": "curl: Command failed: curl -k -sS -o /dev/null -w %{http_code} --max-time 25 http://www.jxlib.gov.cn/\ncurl: (6) Could not resolve host: www.jxlib.gov.cn\n"
       }
     },
     {
@@ -630,8 +635,8 @@
       "health": {
         "ok": false,
         "httpStatus": null,
-        "latencyMs": 30306,
-        "checkedAt": "2026-11-27T20:40:04.866Z",
+        "latencyMs": 35207,
+        "checkedAt": "2026-11-27T20:52:24.188Z",
         "error": "curl: spawnSync curl ETIMEDOUT"
       }
     },
@@ -655,10 +660,11 @@
       "effort": "0.5-1 人日（视资源形态）",
       "addedAt": "2026-11-28",
       "health": {
-        "ok": true,
-        "httpStatus": 200,
-        "latencyMs": 373,
-        "checkedAt": "2026-11-27T20:40:04.866Z"
+        "ok": false,
+        "httpStatus": null,
+        "latencyMs": 35502,
+        "checkedAt": "2026-11-27T20:52:24.188Z",
+        "error": "curl: spawnSync curl ETIMEDOUT"
       }
     },
     {
@@ -681,10 +687,11 @@
       "effort": "0.5-1 人日（视资源形态）",
       "addedAt": "2026-11-28",
       "health": {
-        "ok": true,
-        "httpStatus": 200,
-        "latencyMs": 217,
-        "checkedAt": "2026-11-27T20:40:04.866Z"
+        "ok": false,
+        "httpStatus": null,
+        "latencyMs": 35500,
+        "checkedAt": "2026-11-27T20:52:24.188Z",
+        "error": "curl: spawnSync curl ETIMEDOUT"
       }
     },
     {
@@ -707,10 +714,11 @@
       "effort": "0.5-1 人日（视资源形态）",
       "addedAt": "2026-11-28",
       "health": {
-        "ok": true,
-        "httpStatus": 200,
-        "latencyMs": 133,
-        "checkedAt": "2026-11-27T20:40:04.866Z"
+        "ok": false,
+        "httpStatus": null,
+        "latencyMs": 35502,
+        "checkedAt": "2026-11-27T20:52:24.188Z",
+        "error": "curl: spawnSync curl ETIMEDOUT"
       }
     },
     {
@@ -735,9 +743,9 @@
       "health": {
         "ok": false,
         "httpStatus": null,
-        "latencyMs": 165,
-        "checkedAt": "2026-11-27T20:40:04.866Z",
-        "error": "curl: Command failed: curl -k -sS -o NUL -w %{http_code} --max-time 20 http://www.sdlib.com/\ncurl: (6) Could not resolve host: www.sdlib.com\r\n"
+        "latencyMs": 465,
+        "checkedAt": "2026-11-27T20:52:24.188Z",
+        "error": "curl: Command failed: curl -k -sS -o /dev/null -w %{http_code} --max-time 25 http://www.sdlib.com/\ncurl: (6) Could not resolve host: www.sdlib.com\n"
       }
     },
     {
@@ -761,10 +769,10 @@
       "addedAt": "2026-11-28",
       "health": {
         "ok": false,
-        "httpStatus": 502,
-        "latencyMs": 6140,
-        "checkedAt": "2026-11-27T20:40:04.866Z",
-        "error": "unexpected status 502 (expected 200)"
+        "httpStatus": 403,
+        "latencyMs": 945,
+        "checkedAt": "2026-11-27T20:52:24.188Z",
+        "error": "unexpected status 403 (expected 200)"
       }
     },
     {
@@ -789,9 +797,9 @@
       "health": {
         "ok": false,
         "httpStatus": null,
-        "latencyMs": 100,
-        "checkedAt": "2026-11-27T20:40:04.866Z",
-        "error": "curl: Command failed: curl -k -sS -o NUL -w %{http_code} --max-time 20 http://www.tblib.org.cn/\ncurl: (6) Could not resolve host: www.tblib.org.cn\r\n"
+        "latencyMs": 529,
+        "checkedAt": "2026-11-27T20:52:24.188Z",
+        "error": "curl: Command failed: curl -k -sS -o /dev/null -w %{http_code} --max-time 25 http://www.tblib.org.cn/\ncurl: (6) Could not resolve host: www.tblib.org.cn\n"
       }
     },
     {
@@ -816,8 +824,8 @@
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 1517,
-        "checkedAt": "2026-11-27T20:40:04.866Z"
+        "latencyMs": 2751,
+        "checkedAt": "2026-11-27T20:52:24.188Z"
       }
     }
   ]
