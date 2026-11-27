@@ -1,0 +1,23 @@
+{
+  "id": "nlc",
+  "name": "国家图书馆·民国地方文献",
+  "nameEn": "National Library of China - Republican Local Documents",
+  "region": "全国",
+  "category": "民国文献",
+  "priority": 0,
+  "status": "active",
+  "access": "anonymous",
+  "homepage": "https://read.nlc.cn",
+  "description": "国家图书馆数字资源门户，公版民国地方文献（民国时期地方志、报纸等）可匿名检索、逐页在线阅读。由插件内置 nlc.js 适配器直接读取，不需要本索引。",
+  "capabilities": ["search", "browse", "page-image", "ocr-text"],
+  "adapter": "builtin:nlc",
+  "adapterNote": "已内置于 dsh-books-plugin 的 nlc.js，apiBase=https://mg.nlc.cn/api/，fileServer=https://mg.nlc.cn/guotu/",
+  "license": "公版民国文献（依中国著作权法，发表超过50年）",
+  "rightsNote": "仅在线浏览，不下载、不落盘、不批量抓取；当代阅文合作电子书为版权书，不在收录范围。",
+  "probe": {
+    "method": "POST",
+    "url": "https://mg.nlc.cn/api/bookApi/selectBookPropertiesList?page=1&rows=1&sort=createTime&order=desc",
+    "expectStatus": 200
+  },
+  "addedAt": "2026-11-27"
+}

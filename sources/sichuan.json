@@ -1,0 +1,24 @@
+{
+  "id": "sichuan",
+  "name": "四川省图书馆·珍贵古籍数据库",
+  "nameEn": "Sichuan Provincial Library - Precious Ancient Books",
+  "region": "四川",
+  "category": "古籍",
+  "priority": 1,
+  "status": "candidate",
+  "access": "anonymous",
+  "homepage": "https://www.sclib.cn/v2/p/61c35688843e8311ef2adad6a9dd4efb0cd9",
+  "description": "2025-10 上线免费开放，珍贵古籍 141 部 1636 册（国名录 108 部 1315 册/省名录 127 部 1523 册/双重 94 部 1202 册），四部分类+多信息筛选+题名/责任者/版本/全文高级检索，支持原文图像/原文文本/图文展示。镇馆明《洪武南藏》、最早巴蜀方志《华阳国志》十二卷、《陈老莲水浒叶子》、《茶经》三卷。",
+  "capabilities": ["search", "browse", "page-image", "ocr-text"],
+  "adapter": "none",
+  "adapterNote": "平台单一 JS /assets/js/v2.js?v=2026011508（len 12788），endpoint 待逆向。",
+  "license": "公版古籍",
+  "rightsNote": "免费开放。",
+  "probe": {
+    "method": "GET",
+    "url": "https://www.sclib.cn/v2/p/61c35688843e8311ef2adad6a9dd4efb0cd9",
+    "expectStatus": 200
+  },
+  "effort": "2-3 人日",
+  "addedAt": "2026-11-27"
+}

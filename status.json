@@ -1,0 +1,75 @@
+{
+  "generatedAt": "2026-11-27T15:54:23.311Z",
+  "probe": {
+    "timeoutMs": 25000,
+    "node": "v24.20.0"
+  },
+  "sources": {
+    "guangdong": {
+      "name": "广东省立中山图书馆·开放资源",
+      "priority": 1,
+      "sourceStatus": "candidate",
+      "adapter": "none",
+      "ok": true,
+      "httpStatus": 200,
+      "latencyMs": 703,
+      "bytes": 6854,
+      "contentType": "application/json; charset=utf-8"
+    },
+    "hunan": {
+      "name": "湖南省图书馆·古籍智慧化平台",
+      "priority": 2,
+      "sourceStatus": "candidate",
+      "adapter": "none",
+      "ok": true,
+      "httpStatus": 200,
+      "latencyMs": 116,
+      "bytes": 771,
+      "contentType": "text/html"
+    },
+    "jiangsu": {
+      "name": "江苏省古籍数字资源集成平台",
+      "priority": 1,
+      "sourceStatus": "candidate",
+      "adapter": "none",
+      "ok": true,
+      "httpStatus": 200,
+      "latencyMs": 89,
+      "bytes": 3941,
+      "contentType": "text/html; charset=utf-8"
+    },
+    "nlc": {
+      "name": "国家图书馆·民国地方文献",
+      "priority": 0,
+      "sourceStatus": "active",
+      "adapter": "builtin:nlc",
+      "ok": true,
+      "httpStatus": 200,
+      "latencyMs": 290,
+      "bytes": 1152,
+      "contentType": "application/json"
+    },
+    "shaanxi": {
+      "name": "陕西省图书馆·陕西省历史文献数据库",
+      "priority": 1,
+      "sourceStatus": "candidate",
+      "adapter": "none",
+      "ok": true,
+      "httpStatus": 200,
+      "latencyMs": 395,
+      "bytes": 2076,
+      "contentType": "text/html"
+    },
+    "sichuan": {
+      "name": "四川省图书馆·珍贵古籍数据库",
+      "priority": 1,
+      "sourceStatus": "candidate",
+      "adapter": "none",
+      "ok": true,
+      "httpStatus": 200,
+      "latencyMs": 167,
+      "bytes": 3282,
+      "contentType": "text/html;charset=UTF-8"
+    }
+  }
+}

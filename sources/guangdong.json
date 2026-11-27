@@ -1,0 +1,25 @@
+{
+  "id": "guangdong",
+  "name": "广东省立中山图书馆·开放资源",
+  "nameEn": "Sun Yat-sen Library of Guangdong Province - Open Resources",
+  "region": "广东",
+  "category": "古籍/地方文献/华侨报刊",
+  "priority": 1,
+  "status": "candidate",
+  "access": "anonymous",
+  "homepage": "https://www.zslib.com.cn/",
+  "description": "广东省立中山图书馆开放资源目录，通过公开 API 可按分类列出资源并筛出匿名可读项（needLogin=N）。缩微数字化文献 160 万拍、珍稀古籍 34 部、1949 年前华侨报刊 200 余种。",
+  "capabilities": ["browse", "metadata", "link"],
+  "adapter": "none",
+  "adapterNote": "公开 API：POST https://www.zslib.com.cn/Api/GetRlmsList，body {\"cate\":\"gj\",\"page\":1,\"pageSize\":20}（cate=gj/dfwx/tszy/wwzy/ysp/sw），返回 list[].libs[0].{onlyid,needLogin,url}；needLogin=N 即匿名可读；跳转 /jump?onlyid=...&appid=...。逐页图片接口需抓包。",
+  "license": "公版古籍/民国报刊",
+  "rightsNote": "仅收录 API 标记 needLogin=N 的公开资源",
+  "probe": {
+    "method": "POST",
+    "url": "https://www.zslib.com.cn/Api/GetRlmsList",
+    "body": {"cate": "gj", "page": 1, "pageSize": 20},
+    "expectStatus": 200
+  },
+  "effort": "0.5-1 人日（元数据层易，逐页需抓包）",
+  "addedAt": "2026-11-27"
+}

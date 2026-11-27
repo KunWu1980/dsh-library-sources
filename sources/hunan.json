@@ -1,0 +1,24 @@
+{
+  "id": "hunan",
+  "name": "湖南省图书馆·古籍智慧化平台",
+  "nameEn": "Hunan Library - Ancient Books Intelligence Platform",
+  "region": "湖南",
+  "category": "古籍",
+  "priority": 2,
+  "status": "candidate",
+  "access": "anonymous",
+  "homepage": "https://hnlib.ydzh.net/pancient/index.html#/zhh_home",
+  "description": "Vite SPA，权威页面标注'开放数据'。六馆中唯一暴露完整逐页端点；含全省古籍目录与全文影像。",
+  "capabilities": ["search", "browse", "page-image", "ocr-text", "fulltext"],
+  "adapter": "none",
+  "adapterNote": "API baseURL=/gujiapi，端点 /guji/search/searchbook、/guji/search/seniorcontent、/guji/gujiCongInfo/list、/shumu/gujiShumuInfo/list；逐页 /readBook、/readBookImg、/readBookImgS、/readBookText、/readBookHigh；图片 CDN https://cdn.ydzh.net/yudi/pic/yudi/static3/。响应 AES 加密，请求头 device/appId/visitType/timeStamp/nonceStr/sign/Authorization，JS 硬编码密钥 CryptoJS.enc.Latin1.parse('abcd20220105hnsx')，有 setInterval+debugger 反调试。",
+  "license": "公版古籍",
+  "rightsNote": "平台标注开放数据；匿名访问。",
+  "probe": {
+    "method": "GET",
+    "url": "https://hnlib.ydzh.net/pancient/index.html",
+    "expectStatus": 200
+  },
+  "effort": "1.5-2 人日（需破 AES + 签名）",
+  "addedAt": "2026-11-27"
+}

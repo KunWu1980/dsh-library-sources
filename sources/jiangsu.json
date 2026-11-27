@@ -1,0 +1,35 @@
+{
+  "id": "jiangsu",
+  "name": "江苏省古籍数字资源集成平台",
+  "nameEn": "Jiangsu Ancient Books Digital Resource Platform",
+  "region": "江苏",
+  "category": "古籍",
+  "priority": 1,
+  "status": "candidate",
+  "access": "anonymous",
+  "homepage": "http://zggj.jslib.org.cn/#/home",
+  "description": "南京图书馆建设的省级古籍数字资源平台，匿名游客可浏览全文。古籍目录 104807 条、全文影像 5035 部/24644 册/3272938 页，专题含清人文集、稀见方志。",
+  "capabilities": ["search", "browse", "page-image", "ocr-text"],
+  "adapter": "none",
+  "adapterNote": "Vue SPA，API 在 /portal/book/*；参数经 CryptoJS 编码/签名，getBookById 需先解码。JS bundle 提取到参数表：getTxtByPage(recordId,volumeName,pageName)、getBookById(bookId)、imgInfo(bookId)、pageSearch(bookId)。需在项目中实现签名适配器。",
+  "license": "公版古籍",
+  "rightsNote": "平台声明免费、开放、全网发布；以游客方式登录即可浏览全文。",
+  "probe": {
+    "method": "GET",
+    "url": "http://zggj.jslib.org.cn/",
+    "expectStatus": 200
+  },
+  "apiEndpoints": [
+    "/portal/book/mainSearch",
+    "/portal/book/pageSearch",
+    "/portal/book/newPageSearch",
+    "/portal/book/federatedSearch",
+    "/portal/book/getBookById",
+    "/portal/book/getMasterSlaveCatalogue",
+    "/portal/book/view",
+    "/portal/book/imgInfo",
+    "/portal/book/getTxtByPage"
+  ],
+  "effort": "2-3 人日（含签名逆向）",
+  "addedAt": "2026-11-27"
+}

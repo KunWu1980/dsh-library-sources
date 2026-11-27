@@ -1,0 +1,24 @@
+{
+  "id": "shaanxi",
+  "name": "陕西省图书馆·陕西省历史文献数据库",
+  "nameEn": "Shaanxi Provincial Library - Historical Documents Database",
+  "region": "陕西",
+  "category": "古籍/方志/民国报纸",
+  "priority": 1,
+  "status": "candidate",
+  "access": "anonymous",
+  "homepage": "https://lswxsjk.sxlib.org.cn/home",
+  "description": "2026-10-27 上线面向社会公众开放服务，首批 20 余万拍，17 家共建单位。栏目含珍贵古籍、陕西方志（清《陕西通志》）、民国报纸（《西京日报》《秦风日报》《群众日报》）、民国照片；支持书名著者索书号检索、原图阅览、目录跳转、图像缩放、图文对照（左原图右 OCR 文本）。",
+  "capabilities": ["search", "browse", "page-image", "ocr-text"],
+  "adapter": "none",
+  "adapterNote": "Vue SPA，HTML 含 /css/chunk-*.css 与 /js/chunk-*.js + /js/app.js；逐页 endpoint 待逆向。",
+  "license": "公版古籍/民国文献",
+  "rightsNote": "面向社会公众开放服务，匿名浏览。",
+  "probe": {
+    "method": "GET",
+    "url": "https://lswxsjk.sxlib.org.cn/home",
+    "expectStatus": 200
+  },
+  "effort": "2-3 人日",
+  "addedAt": "2026-11-27"
+}
