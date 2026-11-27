@@ -67,7 +67,10 @@ for (const file of files) {
     addedAt: s.addedAt,
     health: live || statusData
       ? {
-          ok: live?.ok ?? null,
+          // Overseas-runner failures are geo noise, not evidence: only ok:true
+          // is trustworthy there, everything else becomes unknown (null) so
+          // the plugin UI never shows a false red flag from a foreign vantage.
+          ok: RUNNER_RUN && live && live.ok === false ? null : (live?.ok ?? null),
           httpStatus: live?.httpStatus,
           latencyMs: live?.latencyMs,
           checkedAt: statusData?.generatedAt ?? null,
