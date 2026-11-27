@@ -1,0 +1,26 @@
+{
+  "id": "shanxi",
+  "name": "山西省图书馆",
+  "nameEn": "Shanxi Provincial Library",
+  "region": "山西",
+  "category": "门户/综合",
+  "priority": 3,
+  "status": "candidate",
+  "access": "unknown",
+  "homepage": "http://lib.sx.cn/",
+  "description": "门户 502 Bad Gateway（本机 2026-11-28 实测）。",
+  "capabilities": [
+    "browse"
+  ],
+  "adapter": "none",
+  "adapterNote": "2026-11-28 省级门户普查：门户本机探测不可达（HTTP 502）。门户 502 Bad Gateway（本机 2026-11-28 实测）。",
+  "license": "视具体资源而定",
+  "rightsNote": "全文资源通常需读者证/实名注册或馆内访问。",
+  "probe": {
+    "method": "GET",
+    "url": "http://lib.sx.cn/",
+    "expectStatus": 200
+  },
+  "effort": "0.5-1 人日（视资源形态）",
+  "addedAt": "2026-11-28"
+}

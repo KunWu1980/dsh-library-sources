@@ -8,17 +8,17 @@
   "status": "candidate",
   "access": "anonymous",
   "homepage": "https://www.henanlib.com/",
-  "description": "匿名可达 200，API /api/public/henan/site|catalog|home/categories|resources 零鉴权，total=472，但以音视频资源为主，电子书较少。",
+  "description": "门户匿名可达 200；2026-11-28 复查：早期调研的 /api/public/henan/site|catalog|home/categories|resources 端点已全部 404（页面找不到），接口面已变更。当初 total=472 以音视频为主、电子书较少。",
   "capabilities": ["browse"],
   "adapter": "none",
-  "adapterNote": "API 零鉴权但以音视频为主，书籍类内容少。",
+  "adapterNote": "2026-11-28 复查：/api/public/henan/* 全部 404（接口下线或迁移），采集方式需重新逆向；即使接口恢复也以音视频为主、书籍类内容少，优先级低。",
   "license": "馆藏公开资源",
-  "rightsNote": "公众可访问。",
+  "rightsNote": "公众可访问；接口面已变更需重新探查。",
   "probe": {
     "method": "GET",
     "url": "https://www.henanlib.com/",
     "expectStatus": 200
   },
-  "effort": "0.5-1 人日",
+  "effort": "0.5-1 人日（需先重新逆向接口）",
   "addedAt": "2026-11-28"
 }
