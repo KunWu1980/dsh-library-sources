@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-27T20:21:52.866Z",
+  "generatedAt": "2026-11-27T20:34:48.541Z",
   "probe": {
     "timeoutMs": 20000,
     "node": "v24.20.0"
@@ -12,7 +12,7 @@
       "adapter": "builtin:bt",
       "ok": true,
       "httpStatus": 200,
-      "latencyMs": 2242,
+      "latencyMs": 1939,
       "bytes": 12755,
       "contentType": "text/html; charset=utf-8"
     },
@@ -23,7 +23,7 @@
       "adapter": "none",
       "ok": true,
       "httpStatus": 200,
-      "latencyMs": 225,
+      "latencyMs": 270,
       "bytes": 60131,
       "contentType": "text/html; charset=utf-8"
     },
@@ -34,7 +34,7 @@
       "adapter": "none",
       "ok": true,
       "httpStatus": 200,
-      "latencyMs": 176,
+      "latencyMs": 197,
       "bytes": 142729,
       "contentType": "text/html;charset=UTF-8"
     },
@@ -45,7 +45,7 @@
       "adapter": "builtin:gd",
       "ok": true,
       "httpStatus": 200,
-      "latencyMs": 353,
+      "latencyMs": 370,
       "bytes": 6854,
       "contentType": "application/json; charset=utf-8"
     },
@@ -56,7 +56,7 @@
       "adapter": "none",
       "ok": true,
       "httpStatus": 200,
-      "latencyMs": 365,
+      "latencyMs": 497,
       "bytes": 98458,
       "contentType": "text/html;charset=UTF-8"
     },
@@ -67,7 +67,7 @@
       "adapter": "none",
       "ok": true,
       "httpStatus": 200,
-      "latencyMs": 225,
+      "latencyMs": 199,
       "bytes": 3950,
       "contentType": "application/json"
     },
@@ -78,7 +78,7 @@
       "adapter": "builtin:hn",
       "ok": true,
       "httpStatus": 200,
-      "latencyMs": 126,
+      "latencyMs": 118,
       "bytes": 29,
       "contentType": "application/json;charset=utf-8"
     },
@@ -89,7 +89,7 @@
       "adapter": "builtin:js",
       "ok": true,
       "httpStatus": 200,
-      "latencyMs": 295,
+      "latencyMs": 117,
       "bytes": 494,
       "contentType": "application/json;charset=utf-8"
     },
@@ -100,7 +100,7 @@
       "adapter": "builtin:nlc",
       "ok": true,
       "httpStatus": 200,
-      "latencyMs": 303,
+      "latencyMs": 257,
       "bytes": 1152,
       "contentType": "application/json"
     },
@@ -111,8 +111,8 @@
       "adapter": "builtin:qh",
       "ok": true,
       "httpStatus": 200,
-      "latencyMs": 156,
-      "bytes": 13636,
+      "latencyMs": 168,
+      "bytes": 13676,
       "contentType": "text/html; charset=utf-8"
     },
     "shaanxi": {
@@ -122,7 +122,7 @@
       "adapter": "builtin:sx",
       "ok": true,
       "httpStatus": 200,
-      "latencyMs": 548,
+      "latencyMs": 377,
       "bytes": 3830,
       "contentType": "application/json"
     },
@@ -133,7 +133,7 @@
       "adapter": "none",
       "ok": true,
       "httpStatus": 200,
-      "latencyMs": 148,
+      "latencyMs": 164,
       "bytes": 140310,
       "contentType": "text/html"
     },
@@ -144,7 +144,7 @@
       "adapter": "none",
       "ok": true,
       "httpStatus": 200,
-      "latencyMs": 178,
+      "latencyMs": 169,
       "bytes": 3282,
       "contentType": "text/html;charset=UTF-8"
     },
@@ -155,7 +155,7 @@
       "adapter": "none",
       "ok": true,
       "httpStatus": 200,
-      "latencyMs": 343,
+      "latencyMs": 326,
       "bytes": 0,
       "contentType": "",
       "note": "via curl fallback"

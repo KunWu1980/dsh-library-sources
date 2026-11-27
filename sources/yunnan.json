@@ -6,12 +6,12 @@
   "category": "古籍/地方文献",
   "priority": 2,
   "status": "candidate",
-  "access": "registration",
+  "access": "account",
   "homepage": "https://msq.ynlib.cn/",
   "description": "2023-01 第七次联合发布善本 63 部 381 册/50604 拍；自 2014 年至今数字化 2000 余种 4651 册地方文献、863 部 3682 册古籍善本、1626 种 6564 拍拓片，累计 751 部 3228 册。需注册（读者卡或实名制）方可阅读。",
   "capabilities": ["browse", "page-image"],
   "adapter": "none",
-  "adapterNote": "需注册读者账号；服务器 CR/LF 异常致 PowerShell Invoke-WebRequest 报协议冲突，须用 curl。",
+  "adapterNote": "2026-11-28 复查：匿名不可达。前端 bundle 已逆向（AES key=MSQLHKJ1007YUNAN / iv=YUNNANGMSQ1007lh，与江苏同款封装），/portal/book/mainSearch 以任意 JSON/表单体均返回 'json格式错误'（Jetty 9.4.46），/readDetail 与 /imageText 路由有 userId 登录守卫跳 /login，图片服务 /fileBookWeb/ 亦依赖登录态。判定 access=account，无匿名阅读入口。",
   "license": "公版古籍/地方文献",
   "rightsNote": "实名注册后方可访问；数字化资源为图书馆自有数据。",
   "probe": {
@@ -19,6 +19,6 @@
     "url": "https://msq.ynlib.cn/",
     "expectStatus": 200
   },
-  "effort": "2-3 人日（含账号注册流程处理）",
+  "effort": "不适用（无匿名入口，已确认需账号）",
   "addedAt": "2026-11-28"
 }

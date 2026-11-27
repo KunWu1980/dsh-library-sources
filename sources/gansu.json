@@ -6,19 +6,19 @@
   "category": "古籍书目",
   "priority": 2,
   "status": "candidate",
-  "access": "anonymous",
+  "access": "account",
   "homepage": "http://wisdom.chaoxing.com/newwisdom/doordatabase/databasedetail.html?wfwfid=145952&pageId=51729&id=70425",
   "description": "2025-01 公开 2.2 万余部古籍书目（超星 wisdom 平台），书目/元数据层开放。",
   "capabilities": ["browse"],
   "adapter": "none",
-  "adapterNote": "仅书目元数据，全文为超星体系需账号。",
+  "adapterNote": "2026-11-28 复查：数据库详情页为壳（145KB，机构插件/CAS/5read 表单），mobile 版 JS 显示 openUrl 全部指向 SSO 登录门（portal.chaoxing.com/sso/login、authserver.nwu.edu.cn 等），全文需机构账号。书目元数据可能可取（getDoorElecResourceBySeriesFlag），但无匿名全库入口。",
   "license": "书目元数据开放",
-  "rightsNote": "书目公开，全文另有授权。",
+  "rightsNote": "书目公开，全文另有授权（机构账号）。",
   "probe": {
     "method": "GET",
     "url": "http://wisdom.chaoxing.com/newwisdom/doordatabase/databasedetail.html?wfwfid=145952&pageId=51729&id=70425",
     "expectStatus": 200
   },
-  "effort": "0.5-1 人日",
+  "effort": "不适用（全文需机构账号）",
   "addedAt": "2026-11-28"
 }
