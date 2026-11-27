@@ -1,0 +1,24 @@
+{
+  "id": "baotu",
+  "name": "广东省立中山图书馆·报图览粤",
+  "nameEn": "Sun Yat-sen Library of Guangdong - Baotu Lanyue Pictorial",
+  "region": "广东",
+  "category": "画报/图片",
+  "priority": 1,
+  "status": "active",
+  "access": "anonymous",
+  "homepage": "http://183.63.187.59/",
+  "description": "广东省立中山图书馆『报图览粤』：清末民初广东中文画报图片故事集，28 个主题分类（官场/兵警/刑狱/革命/风俗/妇女/江湖/匪盗等），每则一则故事配一张图。完全匿名、纯图片、无 OCR 文本。",
+  "capabilities": ["search", "browse", "page-image"],
+  "adapter": "builtin:bt",
+  "adapterNote": "已接入（图片适配器）：Drupal 7 站点。首页解析 28 个分类链接 /chapter/<id>，分页遍历收集每个分类的故事图（img title 即故事标题）；原图直链 /sites/default/files/stories/<n>_0.jpg 匿名 200（无需 itok）。已接入 2026-11-28，共 28 类约 1689 则故事（经济分类为空）。",
+  "license": "公版画报影像",
+  "rightsNote": "仅在线阅读画报图片，不下载、不落盘",
+  "probe": {
+    "method": "GET",
+    "url": "http://183.63.187.59/",
+    "expectStatus": 200
+  },
+  "effort": "已接入（图片适配器，2026-11-28）",
+  "addedAt": "2026-11-28"
+}

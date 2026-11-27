@@ -17,7 +17,7 @@
   "probe": {
     "method": "POST",
     "url": "http://zggj.jslib.org.cn/portal/book/mainSearch",
-    "body": "{\"typeId\":80,\"index1\":\"ancientbook\",\"variantsType\":0,\"digitalResourcesType\":0,\"userId\":\"\",\"page\":1,\"limit\":1,\"esParams\":[]}",
+    "body": {"typeId": 80, "index1": "ancientbook", "variantsType": 0, "digitalResourcesType": 0, "userId": "", "page": 1, "limit": 1, "esParams": []},
     "expectStatus": 200
   },
   "apiEndpoints": [
