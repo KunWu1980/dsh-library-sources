@@ -2,10 +2,10 @@
   "schema": 1,
   "name": "dsh-library-sources",
   "description": "国内图书馆开放/免版权书籍源索引，供 DSH 书架插件在线图书馆同步使用",
-  "updatedAt": "2026-12-07T09:33:07.150Z",
-  "fetchedAt": "2026-12-07T09:27:19.971Z",
+  "updatedAt": "2026-12-14T15:22:48.920Z",
+  "fetchedAt": "2026-12-14T15:16:22.698Z",
   "count": 30,
-  "activeCount": 9,
+  "activeCount": 7,
   "sources": [
     {
       "id": "nlc",
@@ -31,10 +31,10 @@
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 1321,
-        "checkedAt": "2026-12-07T09:27:19.971Z",
+        "latencyMs": 1861,
+        "checkedAt": "2026-12-14T15:16:22.698Z",
         "okStreak": 0,
-        "probedFrom": "github-actions#47790083438"
+        "probedFrom": "github-actions#49319439999"
       }
     },
     {
@@ -61,11 +61,11 @@
       "health": {
         "ok": null,
         "httpStatus": null,
-        "latencyMs": 444,
-        "checkedAt": "2026-12-07T09:27:19.971Z",
+        "latencyMs": 1543,
+        "checkedAt": "2026-12-14T15:16:22.698Z",
         "okStreak": 0,
-        "error": "curl: Command failed: curl -k -sS -o /dev/null -w %{http_code} --max-time 25 http://183.63.187.59/\ncurl: (7) Failed to connect to 183.63.187.59 port 80 after 218 ms: ",
-        "probedFrom": "github-actions#47790083438"
+        "error": "curl: Command failed: curl -k -sS -o /dev/null -w %{http_code} --max-time 25 http://183.63.187.59/\ncurl: (7) Failed to connect to 183.63.187.59 port 80 after 1276 ms:",
+        "probedFrom": "github-actions#49319439999"
       }
     },
     {
@@ -92,10 +92,10 @@
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 2977,
-        "checkedAt": "2026-12-07T09:27:19.971Z",
+        "latencyMs": 4618,
+        "checkedAt": "2026-12-14T15:16:22.698Z",
         "okStreak": 0,
-        "probedFrom": "github-actions#47790083438"
+        "probedFrom": "github-actions#49319439999"
       }
     },
     {
@@ -122,11 +122,11 @@
       "health": {
         "ok": null,
         "httpStatus": null,
-        "latencyMs": 35064,
-        "checkedAt": "2026-12-07T09:27:19.971Z",
+        "latencyMs": 35499,
+        "checkedAt": "2026-12-14T15:16:22.698Z",
         "okStreak": 0,
         "error": "curl: spawnSync curl ETIMEDOUT",
-        "probedFrom": "github-actions#47790083438"
+        "probedFrom": "github-actions#49319439999"
       }
     },
     {
@@ -153,10 +153,10 @@
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 1151,
-        "checkedAt": "2026-12-07T09:27:19.971Z",
+        "latencyMs": 1623,
+        "checkedAt": "2026-12-14T15:16:22.698Z",
         "okStreak": 0,
-        "probedFrom": "github-actions#47790083438"
+        "probedFrom": "github-actions#49319439999"
       }
     },
     {
@@ -184,11 +184,11 @@
       "health": {
         "ok": null,
         "httpStatus": null,
-        "latencyMs": 35027,
-        "checkedAt": "2026-12-07T09:27:19.971Z",
+        "latencyMs": 35016,
+        "checkedAt": "2026-12-14T15:16:22.698Z",
         "okStreak": 0,
         "error": "curl: spawnSync curl ETIMEDOUT",
-        "probedFrom": "github-actions#47790083438"
+        "probedFrom": "github-actions#49319439999"
       }
     },
     {
@@ -216,11 +216,11 @@
       "health": {
         "ok": null,
         "httpStatus": null,
-        "latencyMs": 35050,
-        "checkedAt": "2026-12-07T09:27:19.971Z",
+        "latencyMs": 35502,
+        "checkedAt": "2026-12-14T15:16:22.698Z",
         "okStreak": 0,
         "error": "curl: spawnSync curl ETIMEDOUT",
-        "probedFrom": "github-actions#47790083438"
+        "probedFrom": "github-actions#49319439999"
       }
     },
     {
@@ -248,42 +248,38 @@
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 1549,
-        "checkedAt": "2026-12-07T09:27:19.971Z",
+        "latencyMs": 3530,
+        "checkedAt": "2026-12-14T15:16:22.698Z",
         "okStreak": 0,
-        "probedFrom": "github-actions#47790083438"
+        "probedFrom": "github-actions#49319439999"
       }
     },
     {
       "id": "gansu",
-      "name": "甘肃省图书馆·古籍数字资源",
+      "name": "甘肃省图书馆·超星古籍书目平台",
       "nameEn": "Gansu Provincial Library - Chaoxing Ancient Books Catalog",
       "region": "甘肃",
       "category": "古籍书目",
       "priority": 2,
-      "status": "active",
-      "access": "anonymous",
-      "homepage": "https://zszy.gslib.com.cn/",
+      "status": "candidate",
+      "access": "account",
+      "homepage": "http://wisdom.chaoxing.com/newwisdom/doordatabase/databasedetail.html?wfwfid=145952&pageId=51729&id=70425",
       "capabilities": [
-        "search",
-        "browse",
-        "metadata",
-        "page-image",
-        "ocr-text"
+        "browse"
       ],
-      "adapter": "builtin:gs",
-      "adapterNote": "已接入（图片+OCR 适配器）：西北地方古籍善本 188 部 / 西北地方戏曲剧本 466 种 / 馆藏古籍 126 部，联合检索含古籍普查著录共 2.28 万条；书影 /api/v1/library/ancient/bookJpg|getAncientPdfPageFile|bookObject 匿名可读，馆藏古籍另有 OCR 文本。普查书目仅著录、无书影。",
+      "adapter": "none",
+      "adapterNote": "2026-11-28 复查：数据库详情页为壳（145KB，机构插件/CAS/5read 表单），mobile 版 JS 显示 openUrl 全部指向 SSO 登录门（portal.chaoxing.com/sso/login、authserver.nwu.edu.cn 等），全文需机构账号。书目元数据可能可取（getDoorElecResourceBySeriesFlag），但无匿名全库入口。",
       "license": "书目元数据开放",
-      "rightsNote": "平台公网开放浏览，仅在线阅读。",
-      "effort": "已接入（图片适配器，2026-12-11）",
-      "addedAt": "2026-12-11",
+      "rightsNote": "书目公开，全文另有授权（机构账号）。",
+      "effort": "不适用（全文需机构账号）",
+      "addedAt": "2026-11-28",
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 1067,
-        "checkedAt": "2026-12-07T09:27:19.971Z",
+        "latencyMs": 2253,
+        "checkedAt": "2026-12-14T15:16:22.698Z",
         "okStreak": 0,
-        "probedFrom": "github-actions#47790083438"
+        "probedFrom": "github-actions#49319439999"
       }
     },
     {
@@ -312,10 +308,10 @@
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 934,
-        "checkedAt": "2026-12-07T09:27:19.971Z",
+        "latencyMs": 1060,
+        "checkedAt": "2026-12-14T15:16:22.698Z",
         "okStreak": 0,
-        "probedFrom": "github-actions#47790083438"
+        "probedFrom": "github-actions#49319439999"
       }
     },
     {
@@ -340,10 +336,10 @@
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 3750,
-        "checkedAt": "2026-12-07T09:27:19.971Z",
+        "latencyMs": 2094,
+        "checkedAt": "2026-12-14T15:16:22.698Z",
         "okStreak": 0,
-        "probedFrom": "github-actions#47790083438"
+        "probedFrom": "github-actions#49319439999"
       }
     },
     {
@@ -369,11 +365,11 @@
       "health": {
         "ok": null,
         "httpStatus": null,
-        "latencyMs": 2386,
-        "checkedAt": "2026-12-07T09:27:19.971Z",
+        "latencyMs": 5066,
+        "checkedAt": "2026-12-14T15:16:22.698Z",
         "okStreak": 0,
         "error": "curl: Command failed: curl -k -sS -o /dev/null -w %{http_code} --max-time 25 https://msq.ynlib.cn/\ncurl: (56) OpenSSL SSL_read: OpenSSL/3.5.5: error:0A000126:SSL rout",
-        "probedFrom": "github-actions#47790083438"
+        "probedFrom": "github-actions#49319439999"
       }
     },
     {
@@ -398,11 +394,11 @@
       "health": {
         "ok": null,
         "httpStatus": null,
-        "latencyMs": 16877,
-        "checkedAt": "2026-12-07T09:27:19.971Z",
+        "latencyMs": 18091,
+        "checkedAt": "2026-12-14T15:16:22.698Z",
         "okStreak": 0,
         "error": "curl: Command failed: curl -k -sS -o /dev/null -w %{http_code} --max-time 25 https://www.ycfw.ahlib.com/\ncurl: (6) Could not resolve host: www.ycfw.ahlib.com\n",
-        "probedFrom": "github-actions#47790083438"
+        "probedFrom": "github-actions#49319439999"
       }
     },
     {
@@ -427,10 +423,10 @@
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 1986,
-        "checkedAt": "2026-12-07T09:27:19.971Z",
+        "latencyMs": 2333,
+        "checkedAt": "2026-12-14T15:16:22.698Z",
         "okStreak": 0,
-        "probedFrom": "github-actions#47790083438"
+        "probedFrom": "github-actions#49319439999"
       }
     },
     {
@@ -455,11 +451,11 @@
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 11605,
-        "checkedAt": "2026-12-07T09:27:19.971Z",
+        "latencyMs": 11221,
+        "checkedAt": "2026-12-14T15:16:22.698Z",
         "okStreak": 0,
         "note": "via curl fallback",
-        "probedFrom": "github-actions#47790083438"
+        "probedFrom": "github-actions#49319439999"
       }
     },
     {
@@ -484,10 +480,10 @@
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 3505,
-        "checkedAt": "2026-12-07T09:27:19.971Z",
+        "latencyMs": 2691,
+        "checkedAt": "2026-12-14T15:16:22.698Z",
         "okStreak": 0,
-        "probedFrom": "github-actions#47790083438"
+        "probedFrom": "github-actions#49319439999"
       }
     },
     {
@@ -512,10 +508,10 @@
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 1716,
-        "checkedAt": "2026-12-07T09:27:19.971Z",
+        "latencyMs": 1857,
+        "checkedAt": "2026-12-14T15:16:22.698Z",
         "okStreak": 0,
-        "probedFrom": "github-actions#47790083438"
+        "probedFrom": "github-actions#49319439999"
       }
     },
     {
@@ -540,11 +536,11 @@
       "health": {
         "ok": null,
         "httpStatus": 403,
-        "latencyMs": 1504,
-        "checkedAt": "2026-12-07T09:27:19.971Z",
+        "latencyMs": 3284,
+        "checkedAt": "2026-12-14T15:16:22.698Z",
         "okStreak": 0,
         "error": "unexpected status 403 (expected 200)",
-        "probedFrom": "github-actions#47790083438"
+        "probedFrom": "github-actions#49319439999"
       }
     },
     {
@@ -570,10 +566,10 @@
         "ok": null,
         "httpStatus": null,
         "latencyMs": 35501,
-        "checkedAt": "2026-12-07T09:27:19.971Z",
+        "checkedAt": "2026-12-14T15:16:22.698Z",
         "okStreak": 0,
         "error": "curl: spawnSync curl ETIMEDOUT",
-        "probedFrom": "github-actions#47790083438"
+        "probedFrom": "github-actions#49319439999"
       }
     },
     {
@@ -598,41 +594,38 @@
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 1116,
-        "checkedAt": "2026-12-07T09:27:19.971Z",
+        "latencyMs": 1335,
+        "checkedAt": "2026-12-14T15:16:22.698Z",
         "okStreak": 0,
-        "probedFrom": "github-actions#47790083438"
+        "probedFrom": "github-actions#49319439999"
       }
     },
     {
       "id": "hubei",
-      "name": "湖北省图书馆·湖北地方文献",
+      "name": "湖北省图书馆·公共数字资源",
       "nameEn": "Hubei Provincial Library - Public Digital Resources",
       "region": "湖北",
       "category": "综合",
       "priority": 3,
-      "status": "active",
-      "access": "anonymous",
-      "homepage": "http://data.library.hb.cn:8001/hbdfzzt/",
+      "status": "candidate",
+      "access": "sso",
+      "homepage": "https://www.library.hb.cn/portal/public/dataResource/list.do?page=1&limit=5",
       "capabilities": [
-        "search",
-        "browse",
-        "metadata",
-        "page-image"
+        "browse"
       ],
-      "adapter": "builtin:hb",
-      "adapterNote": "已接入（图片适配器）：省志/市县志/历代旧志/年鉴/文史资料五栏目，书目 397 种；search.library.hb.cn was5 检索、hbdfzzt 详情与目录 XML、pdf_images 逐页 PNG 直链匿名可读。平台未开放 OCR 文本，纯图片阅读。",
+      "adapter": "none",
+      "adapterNote": "书目可匿名，全文需 SSO。",
       "license": "馆藏公开资源",
-      "rightsNote": "公开地方文献数字化资源，仅在线阅读。",
-      "effort": "已接入（图片适配器，2026-12-10）",
+      "rightsNote": "全文需读者证登录。",
+      "effort": "0.5-1 人日",
       "addedAt": "2026-11-28",
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 1187,
-        "checkedAt": "2026-12-07T09:27:19.971Z",
+        "latencyMs": 2227,
+        "checkedAt": "2026-12-14T15:16:22.698Z",
         "okStreak": 0,
-        "probedFrom": "github-actions#47790083438"
+        "probedFrom": "github-actions#49319439999"
       }
     },
     {
@@ -657,11 +650,11 @@
       "health": {
         "ok": null,
         "httpStatus": null,
-        "latencyMs": 35502,
-        "checkedAt": "2026-12-07T09:27:19.971Z",
+        "latencyMs": 35504,
+        "checkedAt": "2026-12-14T15:16:22.698Z",
         "okStreak": 0,
         "error": "curl: spawnSync curl ETIMEDOUT",
-        "probedFrom": "github-actions#47790083438"
+        "probedFrom": "github-actions#49319439999"
       }
     },
     {
@@ -672,17 +665,26 @@
       "category": "门户/综合",
       "priority": 3,
       "status": "candidate",
-      "access": "reader-card",
-      "homepage": "https://www.jilinlib.cn/",
+      "access": "unknown",
+      "homepage": "https://www.jllib.com/",
       "capabilities": [
         "browse"
       ],
       "adapter": "none",
-      "adapterNote": "吉林省图书馆已于 2025-11 迁移域名（jllib.com → jilinlib.cn）。馆藏古籍数字资源库（86 种 804 册 205711 页，图像+OCR 对照）入口为 jlbook.m.kunlunwenbao.com，需吉林省图书馆读者证注册登录后方可阅览影像，带水印，无法匿名接入。",
+      "adapterNote": "2026-11-28 复测：jllib.cn 超时、jllib.com returns 400/SSL 握手失败，两条域名均无法稳定访问，待后续复测。",
       "license": "视具体资源而定",
-      "rightsNote": "需读者证注册登录；影像带水印，仅供在线阅读。",
+      "rightsNote": "全文资源通常需读者证/实名注册或馆内访问。",
       "effort": "0.5-1 人日（视资源形态）",
-      "addedAt": "2026-11-28"
+      "addedAt": "2026-11-28",
+      "health": {
+        "ok": null,
+        "httpStatus": null,
+        "latencyMs": 25000,
+        "checkedAt": "2026-12-14T15:16:22.698Z",
+        "okStreak": 5,
+        "error": "fetch timeout after 25000ms",
+        "probedFrom": "github-actions#49319439999"
+      }
     },
     {
       "id": "liaoning",
@@ -706,11 +708,11 @@
       "health": {
         "ok": null,
         "httpStatus": null,
-        "latencyMs": 35500,
-        "checkedAt": "2026-12-07T09:27:19.971Z",
+        "latencyMs": 35487,
+        "checkedAt": "2026-12-14T15:16:22.698Z",
         "okStreak": 0,
         "error": "curl: spawnSync curl ETIMEDOUT",
-        "probedFrom": "github-actions#47790083438"
+        "probedFrom": "github-actions#49319439999"
       }
     },
     {
@@ -736,10 +738,10 @@
         "ok": null,
         "httpStatus": null,
         "latencyMs": 35505,
-        "checkedAt": "2026-12-07T09:27:19.971Z",
+        "checkedAt": "2026-12-14T15:16:22.698Z",
         "okStreak": 0,
         "error": "curl: spawnSync curl ETIMEDOUT",
-        "probedFrom": "github-actions#47790083438"
+        "probedFrom": "github-actions#49319439999"
       }
     },
     {
@@ -764,11 +766,11 @@
       "health": {
         "ok": null,
         "httpStatus": null,
-        "latencyMs": 35503,
-        "checkedAt": "2026-12-07T09:27:19.971Z",
+        "latencyMs": 35502,
+        "checkedAt": "2026-12-14T15:16:22.698Z",
         "okStreak": 0,
         "error": "curl: spawnSync curl ETIMEDOUT",
-        "probedFrom": "github-actions#47790083438"
+        "probedFrom": "github-actions#49319439999"
       }
     },
     {
@@ -793,10 +795,10 @@
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 2072,
-        "checkedAt": "2026-12-07T09:27:19.971Z",
+        "latencyMs": 1901,
+        "checkedAt": "2026-12-14T15:16:22.698Z",
         "okStreak": 0,
-        "probedFrom": "github-actions#47790083438"
+        "probedFrom": "github-actions#49319439999"
       }
     },
     {
@@ -821,11 +823,11 @@
       "health": {
         "ok": null,
         "httpStatus": 403,
-        "latencyMs": 951,
-        "checkedAt": "2026-12-07T09:27:19.971Z",
-        "okStreak": 6,
+        "latencyMs": 1537,
+        "checkedAt": "2026-12-14T15:16:22.698Z",
+        "okStreak": 5,
         "error": "unexpected status 403 (expected 200)",
-        "probedFrom": "github-actions#47790083438"
+        "probedFrom": "github-actions#49319439999"
       }
     },
     {
@@ -850,10 +852,10 @@
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 1915,
-        "checkedAt": "2026-12-07T09:27:19.971Z",
+        "latencyMs": 958,
+        "checkedAt": "2026-12-14T15:16:22.698Z",
         "okStreak": 0,
-        "probedFrom": "github-actions#47790083438"
+        "probedFrom": "github-actions#49319439999"
       }
     },
     {
@@ -878,10 +880,10 @@
       "health": {
         "ok": true,
         "httpStatus": 200,
-        "latencyMs": 2786,
-        "checkedAt": "2026-12-07T09:27:19.971Z",
+        "latencyMs": 6533,
+        "checkedAt": "2026-12-14T15:16:22.698Z",
         "okStreak": 0,
-        "probedFrom": "github-actions#47790083438"
+        "probedFrom": "github-actions#49319439999"
       }
     }
   ]
