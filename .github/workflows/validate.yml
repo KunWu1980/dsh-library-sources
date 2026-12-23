@@ -1,0 +1,26 @@
+name: Validate sources
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Validate source records and README
+        run: node scripts/validate.mjs
+      - name: Run tests
+        run: node --test
+      - name: Check generated index is in sync
+        run: node scripts/build-index.mjs --check

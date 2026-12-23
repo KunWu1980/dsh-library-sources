@@ -9,7 +9,11 @@
   "access": "anonymous",
   "homepage": "https://www.zslib.com.cn/",
   "description": "广东省立中山图书馆开放资源目录，通过公开 API 可按分类列出资源并筛出匿名可读项（needLogin=N）。缩微数字化文献 160 万拍、珍稀古籍 34 部、1949 年前华侨报刊 200 余种。",
-  "capabilities": ["browse", "metadata", "read"],
+  "capabilities": [
+    "browse",
+    "metadata",
+    "read"
+  ],
   "adapter": "builtin:gd",
   "adapterNote": "已接入（文本适配器）：广东通志开放 OCR 全文。GET 183.63.187.55/prod-api/client/tree/list?type=1（25 个带 mediaId 的叶子）；getMediaTrees 取书名/作者；listFiles + getFileContentPunc 取繁简 OCR 全文。纯文本逐页阅读，无需破解图片 AES。",
   "license": "公版古籍/民国报刊",
@@ -17,8 +21,13 @@
   "probe": {
     "method": "POST",
     "url": "https://www.zslib.com.cn/Api/GetRlmsList",
-    "body": {"cate": "gj", "page": 1, "pageSize": 20},
-    "expectStatus": 200
+    "body": {
+      "cate": "gj",
+      "page": 1,
+      "pageSize": 20
+    },
+    "expectStatus": 200,
+    "expectBody": "\"result\":\"1\""
   },
   "effort": "已接入（文本适配器，2026-11-28）",
   "addedAt": "2026-11-27"

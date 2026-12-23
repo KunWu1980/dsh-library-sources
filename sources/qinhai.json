@@ -9,7 +9,11 @@
   "access": "anonymous",
   "homepage": "http://crrs.renrentong.cn/qhfz/index.html",
   "description": "青海文旅资源共享平台（crrs.renrentong.cn/qhfz）。已接入：ajax_book_list.aspx 书目 JSON（180 部地方史志，searchKey 服务端过滤有效）、newsShow.aspx 一次列出全书页图、img.wanjuan.cn 大图直链（a/b/c/t 前缀混排页码）。全匿名，无登录无加密。",
-  "capabilities": ["browse", "search", "page-image"],
+  "capabilities": [
+    "browse",
+    "search",
+    "page-image"
+  ],
   "adapter": "builtin:qh",
   "adapterNote": "已接入（图片适配器）：180 部地方史志，逐页大图阅读。书目按 20/页翻页，searchKey 服务端过滤有效（青海省志→71）；bookInfo.aspx 详情 359 页；newsShow.aspx 一次性列出全书页图做 pageCount 与逐页 URL。",
   "license": "方志公版内容",
@@ -17,7 +21,8 @@
   "probe": {
     "method": "GET",
     "url": "http://crrs.renrentong.cn/ajax/ajax_book_list.aspx?type=list&pageIndex=1&EN=qhfz",
-    "expectStatus": 200
+    "expectStatus": 200,
+    "expectBody": "book_name"
   },
   "effort": "已接入（图片适配器）",
   "addedAt": "2026-11-28"

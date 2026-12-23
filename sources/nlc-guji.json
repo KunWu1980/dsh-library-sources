@@ -1,0 +1,25 @@
+{
+  "id": "nlc-guji",
+  "name": "国家图书馆·中华古籍资源库",
+  "nameEn": "National Library of China - Chinese Ancient Books Resource",
+  "region": "全国",
+  "category": "古籍",
+  "priority": 1,
+  "status": "active",
+  "access": "anonymous",
+  "homepage": "http://read.nlc.cn/thematDataSearch/toGujiIndex",
+  "description": "国家图书馆《中华古籍资源库》公版古籍影像（善本、普通古籍、方志、家谱、碑帖等），支持匿名检索与逐页看图；整册 PDF 全文需国图账号。",
+  "capabilities": ["search", "browse", "metadata", "page-image"],
+  "adapter": "builtin:gj",
+  "adapterNote": "已接入（图片适配器，2026-12-03）：read.nlc.cn 匿名开放目录与书影（107,324 条）；/allSearch/searchList 检索、searchDetail 详情与卷册、OpenObjectBook 阅读壳、img1 逐页书影匿名可读。平台未开放匿名 OCR，纯图片阅读；整册 PDF 全文需国图账号。",
+  "license": "公版古籍（馆藏数字化影像）",
+  "rightsNote": "仅在线阅读，不下载、不落盘。",
+  "probe": {
+    "method": "GET",
+    "url": "http://read.nlc.cn/allSearch/searchList?searchType=1002&showType=1&pageNo=1&searchWord=%E5%8F%B2%E8%AE%B0",
+    "expectStatus": 200,
+    "expectBody": "YMH2019_New_GJG_List1"
+  },
+  "effort": "已接入（图片适配器，2026-12-03）",
+  "addedAt": "2026-12-03"
+}

@@ -9,7 +9,11 @@
   "access": "anonymous",
   "homepage": "https://lswxsjk.sxlib.org.cn/home",
   "description": "2026-10-27 上线面向社会公众开放服务，首批 20 余万拍，17 家共建单位。栏目含珍贵古籍、陕西方志（清《陕西通志》）、民国报纸（《西京日报》《秦风日报》《群众日报》）、民国照片；支持书名著者索书号检索、原图阅览、目录跳转、图像缩放、图文对照（左原图右 OCR 文本）。",
-  "capabilities": ["search", "browse", "page-image"],
+  "capabilities": [
+    "search",
+    "browse",
+    "page-image"
+  ],
   "adapter": "builtin:sx",
   "adapterNote": "已接入（图片适配器）：GET /ancientshaanxi/homePage/getRareAll（104 部：国家名录 48 + 省名录 56）；/homeBook/bookWholeDetail 取元数据；/homeBook/bookVolumeAll + /homeBook/bookPageList 逐卷展平页码；图片直链 /ancientshaanxi/whole/<W>/<V>/watermark/<NNNN>.jpg（watermarkThumbnail 换 watermark 得原图）。平台暂未开放 OCR 文本，纯图片阅读。",
   "license": "公版古籍/民国文献",
@@ -17,7 +21,8 @@
   "probe": {
     "method": "GET",
     "url": "https://lswxsjk.sxlib.org.cn/ancientshaanxi/homePage/getRareAll",
-    "expectStatus": 200
+    "expectStatus": 200,
+    "expectBody": "\"state\":200"
   },
   "effort": "已接入（图片适配器）",
   "geoNote": "2026-11-27 实测：该站从 GitHub Actions 海外 Runner 不可达（curl ETIMEDOUT 35s），从国内网络可达（200/1.5s）。属地域封锁；周度巡检请在境内网络运行，或接受海外 Runner 将其标记为 unreachable。",
