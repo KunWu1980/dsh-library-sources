@@ -40,8 +40,11 @@ function Invoke-Bounded {
     Stop-Process -Id $process.Id -Force -ErrorAction SilentlyContinue
     throw "$Exe $($Arguments -join ' ') timed out after ${TimeoutSeconds}s and was killed"
   }
-  if ($process.ExitCode -ne 0) {
-    throw "$Exe $($Arguments -join ' ') failed with exit code $($process.ExitCode)"
+  # Start-Process under a hidden scheduled session can report an empty
+  # ExitCode even after a clean exit; treat only non-empty non-zero as failure.
+  $code = $process.ExitCode
+  if ($null -ne $code -and $code -ne 0) {
+    throw "$Exe $($Arguments -join ' ') failed with exit code $code"
   }
 }
 
