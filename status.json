@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T09:58:49.014Z",
+  "generatedAt": "2026-12-25T10:01:06.289Z",
   "probe": {
     "timeoutMs": 25000,
     "concurrency": 4,
@@ -14,10 +14,10 @@
       "adapter": "none",
       "ok": true,
       "httpStatus": 200,
-      "latencyMs": 369,
+      "latencyMs": 362,
       "bytes": 0,
       "contentType": "text/html;charset=UTF-8",
-      "checkedAt": "2026-12-23T09:58:49.410Z"
+      "checkedAt": "2026-12-25T10:01:07.633Z"
     },
     "baotu": {
       "name": "广东省立中山图书馆·报图览粤",
@@ -26,10 +26,10 @@
       "adapter": "builtin:bt",
       "ok": true,
       "httpStatus": 200,
-      "latencyMs": 1783,
+      "latencyMs": 2153,
       "bytes": 13109,
       "contentType": "text/html; charset=utf-8",
-      "checkedAt": "2026-12-23T09:58:50.919Z"
+      "checkedAt": "2026-12-25T10:01:09.483Z"
     },
     "chongqing": {
       "name": "重庆·北碚古籍全文检索平台",
@@ -38,10 +38,10 @@
       "adapter": "none",
       "ok": true,
       "httpStatus": 200,
-      "latencyMs": 184,
+      "latencyMs": 235,
       "bytes": 0,
       "contentType": "text/html; charset=utf-8",
-      "checkedAt": "2026-12-23T09:58:49.321Z"
+      "checkedAt": "2026-12-25T10:01:07.568Z"
     },
     "fujian": {
       "name": "福建省图书馆",
@@ -50,10 +50,10 @@
       "adapter": "none",
       "ok": true,
       "httpStatus": 200,
-      "latencyMs": 205,
+      "latencyMs": 273,
       "bytes": 0,
       "contentType": "text/html",
-      "checkedAt": "2026-12-23T09:58:49.344Z"
+      "checkedAt": "2026-12-25T10:01:07.606Z"
     },
     "gansu": {
       "name": "甘肃省图书馆·古籍数字资源",
@@ -62,10 +62,10 @@
       "adapter": "builtin:gs",
       "ok": true,
       "httpStatus": 200,
-      "latencyMs": 538,
+      "latencyMs": 244,
       "bytes": 461,
       "contentType": "application/json",
-      "checkedAt": "2026-12-23T09:58:49.860Z"
+      "checkedAt": "2026-12-25T10:01:07.812Z"
     },
     "guangdong": {
       "name": "广东省立中山图书馆·开放资源",
@@ -74,10 +74,10 @@
       "adapter": "builtin:gd",
       "ok": true,
       "httpStatus": 200,
-      "latencyMs": 437,
+      "latencyMs": 300,
       "bytes": 10828,
       "contentType": "application/json; charset=utf-8",
-      "checkedAt": "2026-12-23T09:58:49.781Z"
+      "checkedAt": "2026-12-25T10:01:07.907Z"
     },
     "guangxi": {
       "name": "广西壮族自治区图书馆",
@@ -86,10 +86,10 @@
       "adapter": "none",
       "ok": true,
       "httpStatus": 200,
-      "latencyMs": 540,
-      "bytes": 474,
-      "contentType": "text/html; charset=utf-8",
-      "checkedAt": "2026-12-23T09:58:49.950Z"
+      "latencyMs": 3449,
+      "bytes": 0,
+      "contentType": "",
+      "checkedAt": "2026-12-25T10:01:11.083Z"
     },
     "guizhou": {
       "name": "贵州省图书馆",
@@ -98,10 +98,10 @@
       "adapter": "none",
       "ok": true,
       "httpStatus": 200,
-      "latencyMs": 157,
+      "latencyMs": 239,
       "bytes": 0,
       "contentType": "text/html;charset=UTF-8",
-      "checkedAt": "2026-12-23T09:58:49.938Z"
+      "checkedAt": "2026-12-25T10:01:08.051Z"
     },
     "hainan": {
       "name": "海南省图书馆",
@@ -110,10 +110,10 @@
       "adapter": "none",
       "ok": true,
       "httpStatus": 200,
-      "latencyMs": 180,
+      "latencyMs": 245,
       "bytes": 0,
       "contentType": "text/html; charset=utf-8",
-      "checkedAt": "2026-12-23T09:58:50.040Z"
+      "checkedAt": "2026-12-25T10:01:08.152Z"
     },
     "hebei": {
       "name": "河北省图书馆",
@@ -122,10 +122,10 @@
       "adapter": "none",
       "ok": true,
       "httpStatus": 200,
-      "latencyMs": 390,
-      "bytes": 14256,
+      "latencyMs": 448,
+      "bytes": 14220,
       "contentType": "text/html",
-      "checkedAt": "2026-12-23T09:58:50.328Z"
+      "checkedAt": "2026-12-25T10:01:08.500Z"
     },
     "heilongjiang": {
       "name": "黑龙江省图书馆",
@@ -134,10 +134,10 @@
       "adapter": "none",
       "ok": true,
       "httpStatus": 200,
-      "latencyMs": 251,
+      "latencyMs": 282,
       "bytes": 0,
       "contentType": "text/html; charset=utf-8",
-      "checkedAt": "2026-12-23T09:58:50.201Z"
+      "checkedAt": "2026-12-25T10:01:08.435Z"
     },
     "henan": {
       "name": "河南省图书馆·公共数字资源",
@@ -146,10 +146,10 @@
       "adapter": "none",
       "ok": true,
       "httpStatus": 200,
-      "latencyMs": 384,
+      "latencyMs": 429,
       "bytes": 0,
       "contentType": "text/html;charset=UTF-8",
-      "checkedAt": "2026-12-23T09:58:50.424Z"
+      "checkedAt": "2026-12-25T10:01:08.864Z"
     },
     "hubei": {
       "name": "湖北省图书馆·湖北地方文献",
@@ -158,10 +158,10 @@
       "adapter": "builtin:hb",
       "ok": true,
       "httpStatus": 200,
-      "latencyMs": 91,
+      "latencyMs": 96,
       "bytes": 28496,
       "contentType": "text/html",
-      "checkedAt": "2026-12-23T09:58:50.292Z"
+      "checkedAt": "2026-12-25T10:01:08.596Z"
     },
     "hunan": {
       "name": "湖南省图书馆·古籍智慧化平台",
@@ -170,10 +170,10 @@
       "adapter": "builtin:hn",
       "ok": true,
       "httpStatus": 200,
-      "latencyMs": 154,
+      "latencyMs": 136,
       "bytes": 811,
       "contentType": "text/html",
-      "checkedAt": "2026-12-23T09:58:50.446Z"
+      "checkedAt": "2026-12-25T10:01:08.732Z"
     },
     "jiangsu": {
       "name": "江苏省古籍数字资源集成平台",
@@ -182,10 +182,10 @@
       "adapter": "builtin:js",
       "ok": true,
       "httpStatus": 200,
-      "latencyMs": 357,
+      "latencyMs": 127,
       "bytes": 566,
       "contentType": "application/json;charset=utf-8",
-      "checkedAt": "2026-12-23T09:58:50.685Z"
+      "checkedAt": "2026-12-25T10:01:08.859Z"
     },
     "jiangxi": {
       "name": "江西省图书馆·远程服务",
@@ -194,10 +194,10 @@
       "adapter": "none",
       "ok": true,
       "httpStatus": 200,
-      "latencyMs": 189,
+      "latencyMs": 215,
       "bytes": 414,
       "contentType": "text/html",
-      "checkedAt": "2026-12-23T09:58:50.614Z"
+      "checkedAt": "2026-12-25T10:01:09.074Z"
     },
     "jilin": {
       "name": "吉林省图书馆",
@@ -206,10 +206,10 @@
       "adapter": "none",
       "ok": false,
       "httpStatus": 400,
-      "latencyMs": 86,
+      "latencyMs": 138,
       "bytes": 0,
       "contentType": "text/html",
-      "checkedAt": "2026-12-23T09:58:50.532Z",
+      "checkedAt": "2026-12-25T10:01:09.002Z",
       "error": "unexpected status 400 (expected 200)"
     },
     "liaoning": {
@@ -219,10 +219,10 @@
       "adapter": "none",
       "ok": true,
       "httpStatus": 200,
-      "latencyMs": 343,
+      "latencyMs": 357,
       "bytes": 0,
       "contentType": "text/html;charset=UTF-8",
-      "checkedAt": "2026-12-23T09:58:50.875Z"
+      "checkedAt": "2026-12-25T10:01:09.359Z"
     },
     "neimenggu": {
       "name": "内蒙古自治区图书馆",
@@ -231,10 +231,10 @@
       "adapter": "none",
       "ok": true,
       "httpStatus": 200,
-      "latencyMs": 173,
+      "latencyMs": 187,
       "bytes": 0,
       "contentType": "text/html",
-      "checkedAt": "2026-12-23T09:58:50.787Z"
+      "checkedAt": "2026-12-25T10:01:09.261Z"
     },
     "ningxia": {
       "name": "宁夏回族自治区图书馆",
@@ -243,10 +243,10 @@
       "adapter": "none",
       "ok": true,
       "httpStatus": 200,
-      "latencyMs": 185,
+      "latencyMs": 167,
       "bytes": 0,
       "contentType": "text/html;charset=UTF-8",
-      "checkedAt": "2026-12-23T09:58:50.870Z"
+      "checkedAt": "2026-12-25T10:01:09.428Z"
     },
     "nlc-guji": {
       "name": "国家图书馆·中华古籍资源库",
@@ -255,10 +255,10 @@
       "adapter": "builtin:gj",
       "ok": true,
       "httpStatus": 200,
-      "latencyMs": 192,
+      "latencyMs": 208,
       "bytes": 32194,
       "contentType": "text/html;charset=UTF-8",
-      "checkedAt": "2026-12-23T09:58:50.979Z"
+      "checkedAt": "2026-12-25T10:01:09.567Z"
     },
     "nlc": {
       "name": "国家图书馆·民国地方文献",
@@ -267,10 +267,10 @@
       "adapter": "builtin:nlc",
       "ok": true,
       "httpStatus": 200,
-      "latencyMs": 277,
+      "latencyMs": 376,
       "bytes": 1308,
       "contentType": "application/json",
-      "checkedAt": "2026-12-23T09:58:51.147Z"
+      "checkedAt": "2026-12-25T10:01:09.804Z"
     },
     "qinhai": {
       "name": "青海省图书馆·青海方志",
@@ -279,10 +279,10 @@
       "adapter": "builtin:qh",
       "ok": true,
       "httpStatus": 200,
-      "latencyMs": 90,
+      "latencyMs": 134,
       "bytes": 15424,
       "contentType": "text/html; charset=utf-8",
-      "checkedAt": "2026-12-23T09:58:50.965Z"
+      "checkedAt": "2026-12-25T10:01:09.618Z"
     },
     "shaanxi": {
       "name": "陕西省图书馆·陕西省历史文献数据库",
@@ -291,10 +291,10 @@
       "adapter": "builtin:sx",
       "ok": true,
       "httpStatus": 200,
-      "latencyMs": 815,
+      "latencyMs": 217,
       "bytes": 5702,
       "contentType": "application/json",
-      "checkedAt": "2026-12-23T09:58:51.735Z"
+      "checkedAt": "2026-12-25T10:01:09.784Z"
     },
     "shandong": {
       "name": "山东省图书馆",
@@ -303,10 +303,10 @@
       "adapter": "none",
       "ok": true,
       "httpStatus": 200,
-      "latencyMs": 190,
+      "latencyMs": 224,
       "bytes": 0,
       "contentType": "text/html",
-      "checkedAt": "2026-12-23T09:58:51.155Z"
+      "checkedAt": "2026-12-25T10:01:09.843Z"
     },
     "shanghai": {
       "name": "上海图书馆·开放数据接口",
@@ -315,10 +315,10 @@
       "adapter": "none",
       "ok": true,
       "httpStatus": 200,
-      "latencyMs": 145,
+      "latencyMs": 155,
       "bytes": 0,
       "contentType": "text/html",
-      "checkedAt": "2026-12-23T09:58:51.124Z"
+      "checkedAt": "2026-12-25T10:01:09.939Z"
     },
     "shanxi": {
       "name": "山西省图书馆",
@@ -327,10 +327,10 @@
       "adapter": "none",
       "ok": false,
       "httpStatus": 502,
-      "latencyMs": 6080,
+      "latencyMs": 6195,
       "bytes": 0,
       "contentType": "application/octet-stream",
-      "checkedAt": "2026-12-23T09:58:57.204Z",
+      "checkedAt": "2026-12-25T10:01:16.000Z",
       "error": "unexpected status 502 (expected 200)"
     },
     "sichuan": {
@@ -340,11 +340,10 @@
       "adapter": "none",
       "ok": true,
       "httpStatus": 200,
-      "latencyMs": 410,
-      "bytes": 3377,
+      "latencyMs": 203,
+      "bytes": 0,
       "contentType": "text/html;charset=UTF-8",
-      "checkedAt": "2026-12-23T09:58:51.557Z",
-      "note": "via curl fallback"
+      "checkedAt": "2026-12-25T10:01:10.047Z"
     },
     "xizang": {
       "name": "西藏自治区图书馆",
@@ -353,10 +352,10 @@
       "adapter": "none",
       "ok": true,
       "httpStatus": 200,
-      "latencyMs": 2793,
+      "latencyMs": 3343,
       "bytes": 0,
       "contentType": "text/html; charset=UTF-8",
-      "checkedAt": "2026-12-23T09:58:53.948Z"
+      "checkedAt": "2026-12-25T10:01:13.282Z"
     },
     "yunnan": {
       "name": "云南省图书馆·云南古籍数字图书馆",
@@ -365,10 +364,10 @@
       "adapter": "none",
       "ok": true,
       "httpStatus": 200,
-      "latencyMs": 954,
+      "latencyMs": 1032,
       "bytes": 2330,
       "contentType": "text/html; charset=utf-8",
-      "checkedAt": "2026-12-23T09:58:52.513Z",
+      "checkedAt": "2026-12-25T10:01:11.080Z",
       "note": "via curl fallback"
     },
     "zhejiang": {
@@ -378,10 +377,10 @@
       "adapter": "none",
       "ok": true,
       "httpStatus": 200,
-      "latencyMs": 1667,
+      "latencyMs": 1706,
       "bytes": 0,
       "contentType": "text/html;charset=utf-8",
-      "checkedAt": "2026-12-23T09:58:53.402Z"
+      "checkedAt": "2026-12-25T10:01:12.787Z"
     }
   }
 }
